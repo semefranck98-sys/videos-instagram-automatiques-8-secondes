@@ -58,3 +58,16 @@ Fais 10 squats, là, maintenant. Voilà, t'as repris.
 Envoie-lui ça 👇
 
 #jereprendslundi #motivation #humour #coachsportif
+
+## Mercredi 30 décembre, 10 h : 08-squat-bouteille.mp4 (18 secondes)
+Pas le temps d'aller à la salle ? Une bouteille d'eau et 5 minutes suffisent pour t'y remettre. 💧
+
+1. Pieds largeur d'épaules
+2. Dos droit, fesses en arrière
+3. Pousse dans les talons, souffle en montant
+
+3 séries de 12, 45 s de repos. Descends seulement jusqu'où c'est confortable, et arrête si tu as mal.
+
+Enregistre-le pour ta prochaine excuse 😏
+
+#squat #sportalamaison #perdreduventre #coachsportif

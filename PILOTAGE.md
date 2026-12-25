@@ -40,8 +40,8 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
   - Journée type avec heures et emojis : assez dense pour être relue.
   - Situation vécue en une phrase, compréhensible sans le son.
   - Accroche à contre-pied, courte, vraie, et liée à l'actualité (fêtes, rentrée).
+- 25/12/2026 : tutoriel squat de 18 secondes programmé le 30/12 à 10 h (`08-squat-bouteille.mp4`), à la demande de Franck. Test : format plus long et appel à enregistrer. Comparer surtout les enregistrements et le temps de visionnage en secondes. Une scène peut fixer sa durée avec `dur` ; `render.js <tmp> video 7` ne rend que la scène 7. Les nouvelles scènes s'ajoutent à la fin de `V`.
 
 ## Prochains Reels à créer
 - 29/12, « Tu as une batterie dans le ventre » : bonhomme à plat après l'apéro et la nuit courte, puis rechargé par marche, sommeil, protéines. Test : comparaison. Appel : s'abonner.
-- 30/12, « Pas le temps ? Fais juste celui-là » : squat avec une bouteille d'eau, muscles allumés, 3 repères numérotés. Test : tutoriel. Appel : enregistrer.
 - 02/01, « Ma routine 2027 » : 5 h réveil, 5 h 01 il se rendort, 12 h salade, 12 h 10 frites, 22 h « demain, promis ». Test : journée type parodique. Appel : envoyer à un ami.
