@@ -33,3 +33,15 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 ## Journal
 - 25/12/2026 : première série de 7 Reels programmée, du 25 décembre au 3 janvier. Les 29, 30 décembre et 2 janvier sont libres pour des Reels tirés des premiers retours.
 - 25/12/2026 : les Reels des 28 et 31 décembre sont en mode notification. Franck les publie lui-même avec une musique connue : ne pas les remettre en automatique. Ils peuvent sortir après 10 h. Comparer ensuite avec les Reels à musique d'origine. L'ajout automatique de musique par Metricool est refusé sur ce compte (il faut un compte Entreprise).
+- 25/12/2026 : le premier Reel (la balance) est bien sorti à 18 h.
+- 25/12/2026 : analyse de comptes suivis par Franck. Structures à tester, sans reprendre leurs images, textes ni personnages :
+  - Tutoriel à enregistrer : problème, explication en image, étapes numérotées, « enregistre ». Un muscle ou un objet s'allume à l'écran.
+  - Comparaison en une image : avant / après une habitude, avec une jauge ou une batterie.
+  - Journée type avec heures et emojis : assez dense pour être relue.
+  - Situation vécue en une phrase, compréhensible sans le son.
+  - Accroche à contre-pied, courte, vraie, et liée à l'actualité (fêtes, rentrée).
+
+## Prochains Reels à créer
+- 29/12, « Tu as une batterie dans le ventre » : bonhomme à plat après l'apéro et la nuit courte, puis rechargé par marche, sommeil, protéines. Test : comparaison. Appel : s'abonner.
+- 30/12, « Pas le temps ? Fais juste celui-là » : squat avec une bouteille d'eau, muscles allumés, 3 repères numérotés. Test : tutoriel. Appel : enregistrer.
+- 02/01, « Ma routine 2027 » : 5 h réveil, 5 h 01 il se rendort, 12 h salade, 12 h 10 frites, 22 h « demain, promis ». Test : journée type parodique. Appel : envoyer à un ami.
