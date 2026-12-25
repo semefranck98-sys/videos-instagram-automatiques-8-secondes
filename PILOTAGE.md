@@ -1,0 +1,34 @@
+# Pilotage des Reels
+
+But : plus de vues, de commentaires, de partages et d'abonnés, avec des Reels d'attraction animés de 8 secondes.
+
+Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de clients ni de clés. Les statistiques se lisent dans Metricool.
+
+## Chaque jour
+1. Lire les stats des Reels publiés depuis au moins 24 h, puis les revoir à 3 et 7 jours.
+2. Les comparer à la médiane des Reels récents du compte au même âge, si possible.
+3. Trouver le problème : accroche (taux de saut), intérêt (durée regardée), partage, commentaire, horaire.
+4. Changer une seule chose à la fois dans le Reel suivant, et noter pourquoi dans le journal.
+5. Créer, vérifier et programmer les prochains Reels.
+
+## Décisions
+- Au moins 2 fois la médiane des vues, ou au moins 5 partages, ou au moins 10 enregistrements : ça marche. Décliner le même modèle avec une autre situation.
+- Taux de saut élevé : refaire l'accroche et la première image.
+- Bon visionnage mais peu de partages : rendre la situation plus reconnaissable.
+- Un seul Reel ne prouve rien. Attendre 3 Reels du même type avant d'abandonner un format.
+
+## Rythme
+- Départ : 1 Reel par jour, à la meilleure heure Metricool.
+- Passer à 2, puis plus (8 au maximum), seulement si les vues par Reel tiennent. Sinon, redescendre.
+- Au moins 3 heures entre deux Reels. Jamais deux fois la même vidéo.
+- Compter aussi les publications faites par Franck.
+
+## Règles
+- Bleu nuit, rouge, blanc. Bonhomme, cerveau, paresseux « FLEMME ». Tutoiement, humour, sans se moquer du physique.
+- Attraction uniquement : pas de vente.
+- Aucun résultat inventé, aucune promesse médicale, aucune image de client.
+- S'inspirer d'un sujet, d'une accroche ou d'une structure qui marche. Ne jamais copier la vidéo, le texte ou le son d'un autre créateur.
+- Ne jamais modifier ni supprimer une publication créée par Franck.
+
+## Journal
+- 25/12/2026 : première série de 7 Reels programmée, du 25 décembre au 3 janvier. Les 29, 30 décembre et 2 janvier sont libres pour des Reels tirés des premiers retours.
