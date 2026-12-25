@@ -32,3 +32,4 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 
 ## Journal
 - 25/12/2026 : première série de 7 Reels programmée, du 25 décembre au 3 janvier. Les 29, 30 décembre et 2 janvier sont libres pour des Reels tirés des premiers retours.
+- 25/12/2026 : les Reels des 28 et 31 décembre sont en mode notification. Franck les publie lui-même avec une musique connue : ne pas les remettre en automatique. Ils peuvent sortir après 10 h. Comparer ensuite avec les Reels à musique d'origine. L'ajout automatique de musique par Metricool est refusé sur ce compte (il faut un compte Entreprise).
