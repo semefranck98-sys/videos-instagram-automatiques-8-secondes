@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;font-family:"Inter Display","Inter",sans-serif;font-weight:900}
+#s{position:absolute;inset:0;background:var(--bg);color:var(--fg)}
+.e{position:absolute;left:80px;width:880px;line-height:1.0;letter-spacing:-.03em;transform-origin:0 50%;will-change:transform}
+.hl{background:var(--ac);color:var(--on);padding:0 .14em .03em;display:inline-block;line-height:1.02;margin-top:.12em;margin-left:-.06em;-webkit-box-decoration-break:clone}
+.sm{font-weight:700;letter-spacing:-.015em;line-height:1.18}
+.foot{position:absolute;left:80px;top:1475px;font-size:32px;font-weight:700}
+.bar{position:absolute;background:var(--fg)}
+.cta{background:var(--fg);color:var(--bg);width:auto;padding:34px 48px 40px;font-size:76px}
+</style><body><div id="s"></div><script>
+const Y={bg:'#FF8A00',fg:'#101B4D',ac:'#101B4D',on:'#FFFFFF'},K={bg:'#1F3FB4',fg:'#FFFFFF',ac:'#FF8A00',on:'#101B4D'},R={bg:'#D6247F',fg:'#FFFFFF',ac:'#FFFFFF',on:'#D6247F'},W={bg:'#FFFFFF',fg:'#1F3FB4',ac:'#D6247F',on:'#FFFFFF'};
+const S=document.getElementById('s'),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-cl(x),4);
+let T=[];
+function pal(p){for(const k in p)S.style.setProperty('--'+k,p[k])}
+// text: y,size,html,in,out,cls
+function tx(y,fs,h,a,b=99,c='',x=80){const d=document.createElement('div');d.className='e '+c;d.style.top=y+'px';d.style.left=x+'px';if(fs)d.style.fontSize=fs+'px';d.innerHTML=h;S.append(d);
+ T.push(t=>{const on=t>=a&&t<b;d.style.visibility=on?'visible':'hidden';const p=a<=0?1:eo((t-a)/.35);d.style.transform=`translateY(${(1-p)*70}px) scale(${1+.012*(t-Math.max(a,0))})`;d.style.opacity=a<=0?1:cl((t-a)/.12)});return d}
+function box(x,y,w,h,a,b,f,col){const d=document.createElement('div');d.className='bar';if(col)d.style.background=col;S.append(d);T.push(t=>{d.style.visibility=t>=a&&t<b?'visible':'hidden';const r=f(t);const o=Object.assign({x,y,w,h},r);d.style.left=o.x+'px';d.style.top=o.y+'px';d.style.width=o.w+'px';d.style.height=o.h+'px';if(o.c)d.style.background=o.c});return d}
+function sw(a,p,q){T.push(t=>pal(t>=a?q:p))}
+function cta(l1,l2,p=5.9){tx(500,112,l1,p);tx(1030,0,l2,p+.35,99,'cta')}
+const V=[
+()=>{sw(5.9,Y,K);tx(330,120,'Ta balance<br>après Noël',0,2.5);
+ const n=tx(700,330,'',0,2.5);T.push(t=>n.textContent='+'+(2.4*eo((t+.25)/1.5)).toFixed(1).replace('.',','));tx(1070,120,'kilos.',0,2.5);
+ tx(430,150,'Respire.',2.5,5.9);tx(640,104,'En 2 jours, c’est<br>surtout de <span class="hl">l’eau</span>',3,5.9);tx(950,50,'Le sel et les glucides en retiennent.<br>Pas 2 kilos de gras.',4,5.9,'sm');
+ cta('Reprends tes<br>repas normaux.<br>Ça redescend.','Envoie à ton pote')},
+()=>{sw(5.9,K,R);const n=tx(480,400,'',0,2.5);T.push(t=>n.textContent=Math.round(200*eo((t+.2)/1.9)));tx(330,110,'Tu fais',0,2.5);tx(910,130,'crunchs<br>par jour ?',0,2.5);
+ tx(420,140,'Ton ventre<br>s’en fout.',2.5,5.9);tx(790,76,'Aucun exercice ne fait fondre le gras à un endroit précis.',3.4,5.9,'sm');
+ tx(400,104,'Ce qui marche :',5.9);tx(590,84,'1. Tout le corps',6.1);tx(710,84,'2. Ton assiette',6.4);tx(830,84,'3. La marche',6.7);tx(1050,0,'DM « DEBLOC »',7,99,'cta')},
+()=>{sw(5.9,W,Y);tx(310,112,'Ta semaine<br>est parfaite',0,2.4);tx(310,112,'Et puis arrive<br><span class="hl">le week-end</span>',2.4,5.9);
+ 'LMMJVSD'.split('').forEach((d,i)=>{const x=80+i*126,we=i>4,st=we?2.7+(i-5)*.5:-.35+i*.3,H=we?[640,560][i-5]:210+(i%3)*18;box(x,0,104,0,0,5.9,t=>{const h=H*eo((t-st)/.5);return{h,y:1290-h}},we?'#D6247F':'#1F3FB4');tx(1310,60,d,0,5.9,'',x+30)});
+ tx(1395,42,'Calories avalées (exemple)',0,5.9,'sm');
+ cta('2 jours peuvent<br>effacer 5 jours<br>d’efforts.','C’est toi, ça ?')},
+()=>{sw(5.9,Y,K);tx(310,124,'2 pintes à<br>l’apéro',0,5.9);
+ [0,1].forEach(i=>{const x=80+i*330,a=i?1:-.4;box(x,680,270,480,0,5.9,()=>({}));box(x+16,696,238,448,0,5.9,()=>({}),'#FF8A00');box(x+16,0,238,0,0,5.9,t=>{const h=430*eo((t-a)/1.4);return{h,y:1144-h}},'#FFF3B8');box(x+16,0,238,0,0,5.9,t=>{const h=430*eo((t-a)/1.4);return{h:Math.min(h,56),y:1144-h}},'#FFFFFF');box(x+270,790,56,28,0,5.9,()=>({}));box(x+298,790,28,220,0,5.9,()=>({}));box(x+270,982,56,28,0,5.9,()=>({}))});
+ const n=tx(1200,118,'',0,5.9);T.push(t=>n.textContent='≈ '+Math.round(420*eo((t-.1)/2.2))+' kcal');
+ tx(1340,62,'Autant qu’un petit repas.',2.9,5.9,'sm');
+ cta('Pas mangé,<br>juste bu.<br>Ça compte<br>quand même.','Tague ton pote')},
+()=>{sw(2.5,K,Y);sw2(5.9,W);tx(340,150,'Ce soir,<br>mange.<br>Bois.<br>Profite.',0,2.5);tx(1060,66,'Oui, c’est ton coach qui le dit.',.9,2.5,'sm');
+ tx(330,110,'Un réveillon',2.5,5.9);const n=tx(470,440,'1',2.5,5.9);tx(920,84,'jour sur 365.',2.5,4);
+ T.push(t=>n.textContent=t<4?'1':Math.round(1+363*eo((t-4)/1)));tx(920,84,'C’est ce que tu fais les 364 autres qui compte.',4,5.9);
+ cta('Bon réveillon.<br>On s’occupe du<br>reste en 2027.','Abonne-toi')},
+()=>{sw(5.9,R,K);tx(320,96,'Résolution 2027',0,5.9);const o=tx(480,150,'Perdre<br>15 kilos',0,2.5);box(70,552,0,22,1.1,2.5,t=>({w:620*eo((t-1.1)/.3)}),'#FF8A00');box(70,702,0,22,1.3,2.5,t=>({w:640*eo((t-1.3)/.3)}),'#FF8A00');tx(880,84,'Trop flou.<br>Tu lâches en février.',1.5,2.5);
+ [['30 min de marche','par jour'],['2 séances de muscu','par semaine'],['Des protéines','à chaque repas']].forEach((r,i)=>{const a=2.5+i*.9,y=510+i*280;tx(y,150,i+1,a,5.9);tx(y+4,78,r[0],a,5.9,'',210);tx(y+92,62,r[1],a,5.9,'sm',210)});
+ cta('Pas 15 kilos.<br>3 habitudes.','Enregistre-le')},
+()=>{sw(5.9,W,R);tx(320,128,'« Je reprends<br>lundi »',0,5.9);
+ [4,11,18,25].forEach((d,i)=>{const x=80+(i%2)*430,y=660+Math.floor(i/2)*340,a=i?.5+i*.55:-1;box(x,y,400,310,a,5.9,()=>({}));tx(y+36,54,'Lundi',a,5.9,'sm',x+36).style.color='#fff';tx(y+110,160,d,a,5.9,'',x+32).style.color='#fff';box(x+20,y+182,0,24,3+i*.4,5.9,t=>({w:360*eo((t-3-i*.4)/.25)}),'#FF8A00')});
+ tx(1355,64,'Lequel, au juste ?',2.6,5.9);
+ cta('Fais 10 squats.<br>Là. Maintenant.<br>Voilà, t’as repris.','Envoie-lui ça')}];
+function sw2(a,q){T.push(t=>{if(t>=a)pal(q)})}
+function load(i){S.innerHTML='';T=[];V[i]();const f=document.createElement('div');f.className='foot';f.textContent='@seme_coaching_coach_sportif';S.append(f);seek(0)}
+function seek(t){T.forEach(f=>f(t))}
+</script></body></html>
