@@ -71,3 +71,23 @@ Pas le temps d'aller à la salle ? Une bouteille d'eau et 5 minutes suffisent po
 Enregistre-le pour ta prochaine excuse 😏
 
 #squat #sportalamaison #perdreduventre #coachsportif
+
+## Mardi 29 décembre, 10 h : 09-batterie.mp4
+Batterie à 3 %, et il reste encore le réveillon. 🪫
+
+Marche 20 minutes, couche-toi plus tôt, mets des protéines à chaque repas. Rien d'extrême, juste de quoi repartir.
+
+Abonne-toi, on recharge ensemble 🔋
+
+Et toi, t'es à combien de % aujourd'hui ? 👇
+
+#fetesdefindannee #energie #humour #coachsportif
+
+## Samedi 2 janvier, 10 h : 10-routine.mp4
+5 h 00 : discipline. 5 h 01 : on verra demain. 😂
+
+Ne change pas toute ta vie en janvier. Choisis une seule habitude et tiens-la.
+
+Envoie à ton ami qui a déjà lâché sa routine 👀
+
+#routine #resolution2027 #humour #coachsportif

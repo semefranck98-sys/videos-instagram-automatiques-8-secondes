@@ -1,6 +1,6 @@
 const{chromium}=require('playwright'),{spawn}=require('child_process'),A=process.argv[2],prev=process.argv[3]=='prev',fs=require('fs');
-(async()=>{const b=await chromium.launch();// 4e argument : numeros des scenes a rendre, ex. 7 ou 0,3
-let q=(process.argv[4]||'0,1,2,3,4,5,6,7').split(',').map(Number);
+(async()=>{const b=await chromium.launch();// 4e argument : numeros des scenes a rendre, ex. 7 ou 8,9
+let q=(process.argv[4]||'0,1,2,3,4,5,6,7,8,9').split(',').map(Number);
 await Promise.all([0,1,2,3].map(async()=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/page.html');let i;
 while((i=q.shift())!==undefined){await p.evaluate(i=>load(i),i);const m=await p.evaluate(()=>({n:C.n,d:C.dur||8,c:C.caps.map(c=>c[0])}));fs.writeFileSync(`${A}/m${i}.json`,JSON.stringify(m));
 if(prev){for(const t of[0,1.6,3.2,4.6,5.8,7.8].map(t=>t*m.d/8)){await p.evaluate(t=>seek(t),t);await p.screenshot({path:`${A}/q${i}_${t}.png`})}continue}

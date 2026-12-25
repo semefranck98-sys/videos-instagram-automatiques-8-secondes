@@ -41,7 +41,7 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
   - Situation vécue en une phrase, compréhensible sans le son.
   - Accroche à contre-pied, courte, vraie, et liée à l'actualité (fêtes, rentrée).
 - 25/12/2026 : tutoriel squat de 18 secondes programmé le 30/12 à 10 h (`08-squat-bouteille.mp4`), à la demande de Franck. Test : format plus long et appel à enregistrer. Comparer surtout les enregistrements et le temps de visionnage en secondes. Une scène peut fixer sa durée avec `dur` ; `render.js <tmp> video 7` ne rend que la scène 7. Les nouvelles scènes s'ajoutent à la fin de `V`.
+- 25/12/2026, bilan du soir : aucun Reel d'attraction n'a encore 24 h, donc pas de conclusion. Sur l'historique du compte, les Reels « défi » retiennent mieux et sont moins zappés que les conseils parlés. Un tutoriel de squat déjà publié par Franck avait été beaucoup zappé dès le début : le comparer au tutoriel animé du 30/12, même exercice. Programmés : 09-batterie (29/12, 10 h, comparaison) et 10-routine (02/01, 10 h, journée type parodique).
 
 ## Prochains Reels à créer
-- 29/12, « Tu as une batterie dans le ventre » : bonhomme à plat après l'apéro et la nuit courte, puis rechargé par marche, sommeil, protéines. Test : comparaison. Appel : s'abonner.
-- 02/01, « Ma routine 2027 » : 5 h réveil, 5 h 01 il se rendort, 12 h salade, 12 h 10 frites, 22 h « demain, promis ». Test : journée type parodique. Appel : envoyer à un ami.
+- À partir du 04/01, un défi animé : « Tiens le squat avec lui », compte à rebours à l'écran, le bonhomme tremble, le paresseux regarde. Test : participation. Appel : tague quelqu'un.
