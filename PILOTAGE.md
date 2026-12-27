@@ -29,6 +29,7 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 - Aucun résultat inventé, aucune promesse médicale, aucune image de client.
 - S'inspirer d'un sujet, d'une accroche ou d'une structure qui marche. Ne jamais copier la vidéo, le texte ou le son d'un autre créateur.
 - Ne jamais modifier ni supprimer une publication créée par Franck.
+- Depuis le 27/12/2026, à la demande de Franck : programmer tous les Reels en mode notification (`autoPublish: false`), jamais en automatique. Il les publie lui-même avec une musique connue. Cette règle prime sur la consigne « publication automatique » de la tâche quotidienne. Dans le bilan, rappeler le Reel du lendemain, et signaler ceux qui ne sont pas sortis sans les publier à sa place.
 
 ## Journal
 - 25/12/2026 : première série de 7 Reels programmée, du 25 décembre au 3 janvier. Les 29, 30 décembre et 2 janvier sont libres pour des Reels tirés des premiers retours.
@@ -44,6 +45,7 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 - 25/12/2026, bilan du soir : aucun Reel d'attraction n'a encore 24 h, donc pas de conclusion. Sur l'historique du compte, les Reels « défi » retiennent mieux et sont moins zappés que les conseils parlés. Un tutoriel de squat déjà publié par Franck avait été beaucoup zappé dès le début : le comparer au tutoriel animé du 30/12, même exercice. Programmés : 09-batterie (29/12, 10 h, comparaison) et 10-routine (02/01, 10 h, journée type parodique).
 - 26/12/2026 : 02-crunchs est bien sorti à 10 h, trop récent pour être jugé. 01-balance, à 24 h : un peu sous la médiane des vues (comparaison sévère, les autres Reels ont eu plus de jours), mais moins zappé que d'habitude. L'accroche en image semble tenir ; le partage reste faible. À revoir à 3 et 7 jours. Le calendrier est plein jusqu'au 03/01 : rien d'ajouté, rythme maintenu à 1 par jour. À appliquer au défi du 04/01 : viser une personne précise à qui l'envoyer, pas « un ami » en général.
 - 27/12/2026 : 04-presque-rien passe aussi en mode notification, à la demande de Franck, qui le publie lui-même avec une musique connue. Ne pas le remettre en automatique ni le republier.
+- 27/12/2026 : tous les Reels restants, du 29/12 au 03/01, passent en mode notification. Seuls 01-balance et 02-crunchs sont sortis avec la musique d'origine.
 
 ## Prochains Reels à créer
 - À partir du 04/01, un défi animé : « Tiens le squat avec lui », compte à rebours à l'écran, le bonhomme tremble, le paresseux regarde. Test : participation. Appel : tague quelqu'un.
