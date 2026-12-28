@@ -54,4 +54,4 @@ w=out+'.tmp.wav';h=wave.open(w,'wb');h.setparams((1,2,sr,0,'NONE',''));h.writefr
 # volume final fixe, sans pompage
 e=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',w,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
 I=float(e[e.rindex('I:')+2:].split()[0])
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',w,'-af',f'volume={-14.5-I:.2f}dB,aresample=192000,alimiter=limit=0.8:level=0:attack=3:release=60','-ar',str(sr),out],check=True)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',w,'-af',f'volume={-17.2-I:.2f}dB,aresample=192000,alimiter=limit=0.6:level=0:attack=3:release=60','-ar',str(sr),out],check=True)
