@@ -50,7 +50,7 @@ Enregistre-le et reviens le voir en février 😏
 
 #resolution2027 #bonneannee #humour #coachsportif
 
-## Dimanche 3 janvier, 18 h : 07-lundi.mp4
+## Lundi 4 janvier, 10 h : 07-lundi.mp4
 « Promis, je reprends lundi. » Oui, mais lequel ? 😂
 
 Fais 10 squats, là, maintenant. Voilà, t'as repris.
@@ -91,3 +91,17 @@ Ne change pas toute ta vie en janvier. Choisis une seule habitude et tiens-la.
 Envoie à ton ami qui a déjà lâché sa routine 👀
 
 #routine #resolution2027 #humour #coachsportif
+
+## Lundi 28 décembre, 10 h : 11-week-end-voix-off.mp4 (13 secondes, muet, voix ajoutée par Franck)
+Même légende que 03-week-end.mp4.
+
+## Dimanche 3 janvier, 18 h : 12-defi-squat.mp4 (13 secondes)
+10 secondes. Lui, il tremble déjà. Et toi ? 😅
+
+Pose ton téléphone, descends en squat et tiens jusqu'à zéro. Reste à une hauteur confortable, et arrête si tu as mal.
+
+T'as tenu ? Dis-moi « OUI » ou « AÏE » 👇
+
+Envoie-le au collègue qui dit toujours « facile ».
+
+#defi #squat #humour #coachsportif
