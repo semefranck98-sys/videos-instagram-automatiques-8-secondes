@@ -92,7 +92,7 @@ Envoie à ton ami qui a déjà lâché sa routine 👀
 
 #routine #resolution2027 #humour #coachsportif
 
-## Date à choisir : 12-deux-kilos-voix-off.mp4 (19,6 secondes, voix de Franck)
+## Date à choisir : 12-deux-kilos-voix-off.mp4 (18,8 secondes, voix de Franck)
 +2 kilos sur la balance ? Respire. 😮‍💨
 
 L'eau retenue avec le sel, tes réserves d'énergie, le repas pas encore digéré : tout ça pèse, et ce n'est pas du gras.
