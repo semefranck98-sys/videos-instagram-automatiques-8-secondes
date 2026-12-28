@@ -91,3 +91,14 @@ Ne change pas toute ta vie en janvier. Choisis une seule habitude et tiens-la.
 Envoie à ton ami qui a déjà lâché sa routine 👀
 
 #routine #resolution2027 #humour #coachsportif
+
+## Date à choisir : 12-deux-kilos-voix-off.mp4 (19,6 secondes, voix de Franck)
++2 kilos sur la balance ? Respire. 😮‍💨
+
+L'eau retenue avec le sel, tes réserves d'énergie, le repas pas encore digéré : tout ça pèse, et ce n'est pas du gras.
+
+Ce qui compte, c'est ton bilan énergétique, pas un matin sur la balance.
+
+Envoie-le à celui ou celle qui panique ce matin 👇
+
+#balance #pertedegras #retentiondeau #coachsportif

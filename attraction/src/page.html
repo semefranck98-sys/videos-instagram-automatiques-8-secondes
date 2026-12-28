@@ -123,9 +123,45 @@ s(t){const days=['LUN','MAR','MER','JEU','VEN'],i=t<2.4?Math.floor(t/.8):3+(t>=3
  else if(t<7.2)m={face:'happy',l:[-150,-330+22*sin(t*11)],r:[150,-330-22*sin(t*11)],tilt:3*sin(t*5)};
  else if(t<10)m={face:'sad',head:14*P(t,7.2,.5)+2*sin(t*2),tilt:3*P(t,7.2,.5),l:[-150,-140],r:[150,-140]};
  else m={face:t>11.7?'wink':'happy',head:-5,s:1.12+.06*P(t,10,.4),l:[-150,-190],r:[L(150,165,P(t,10.1)),L(-190,-385+14*sin(t*7),P(t,10.1))]};
- return man(Object.assign({x:540,y:gr,s:1.12,b},m),t)+f+cal(190,660,1.05,...D,-5+9*fl)}}];
+ return man(Object.assign({x:540,y:gr,s:1.12,b},m),t)+f+cal(190,660,1.05,...D,-5+9*fl)}},
+// voix de Franck : 4e valeur des textes = heure de chaque mot, calee sur sa voix
+{n:'12-deux-kilos-voix-off',dur:19.6,title:[['+2 KILOS SUR LA BALANCE','',82],['C’EST PAS DU GRAS','r',116]],caps:[[0,'Les 2 kilos que tu as vus','sur la balance'],[2.2,'ne sont pas du tout','de la graisse',[2.2,2.32,2.5,2.68,2.78,2.88,2.95,3.02]],[3.3,'mais peuvent provenir','de la rétention d’eau',[3.3,3.46,3.72,4.26,4.44,4.56,4.98]],[5.18,'liée','au sel,',[5.18,5.46,5.56]],[6.18,'du remplissage','des réservoirs d’énergie,',[6.18,6.34,6.84,6.96,7.36]],[8.18,'des aliments encore présents','dans ton système digestif.',[8.18,8.33,8.67,8.91,9.27,9.39,9.57,9.85]],[10.98,'Le stockage et le déstockage','des graisses',[10.98,11.08,11.55,11.65,11.8,12.26,12.38]],[12.6,'se fait','en permanence.',[12.6,12.74,12.86,13.06]],[14.2,'Et c’est','le bilan énergétique',[14.2,14.44,14.56,14.62,14.9]],[15.42,'qui détermine','si tu es en prise',[15.42,15.6,16.08,16.24,16.34,16.42,16.54]],[16.84,'ou en perte','de graisse.',[16.84,17.06,17.24,17.5,17.58]]],cta:'Rassure un pote : envoie-lui',
+s(t){const YE='#F6C453',BL='#5FB4DE',lab=(x,y,s,a,c=WH,f=NV)=>G(x,y,pop(t,a),rc(-s.length*13-26,-34,s.length*26+52,68,c,34)+tx(0,13,s,38,f)),
+ fat=(x,y,s,k,r=0)=>G(x,y,s,pa('M-74 40Q-104 -6 -66 -44Q-34 -88 14 -70Q70 -72 82 -22Q108 34 62 58Q0 82 -74 40Z',YE)+el(-34,-38,20,11,'#FBE3A6')+face(k,t),r),
+ bolt=(x,y,s)=>G(x,y,s,pa('M10 -56L-34 8H-4L-12 56L34 -12H4Z',WH)),
+ wave=(cx,w,y,b,a,c,h)=>{let d=`M${cx-w} ${b}V${y}`;for(let i=0;i<=24;i++)d+=`L${cx-w+w*i/12} ${y+a*sin(i*.75+t*h)}`;return pa(d+`V${b}Z`,c)};
+ // 1. la balance, puis la graisse barree
+ if(t<3.4){const v=(2*P(t,.1,1.5)).toFixed(1).replace('.',','),sh=t>1.96&&t<2.35?6*sin(t*70):0,g=P(t,2.2,.4),st=P(t,2.95,.2);
+  return rc(L(330,140,g),gr-34,420,40,CR,16)+rc(L(350,160,g),gr-46,380,18,WH,9)+G(L(860,820,g),L(800,690,g),1,rc(-135,-70,270,130,NV,24)+tx(0,14,'+'+v,84,t>1.5?PK:WH)+tx(0,48,'kilos',26,WH,500))
+  +man({x:L(540,350,g)+sh,y:gr-44,s:1.08,b:1.08,face:t<1?'ok':t<2.9?'shock':'happy',head:t<1?0:t<2.9?-4:4,l:t>1.6&&t<2.9?[-64,-325]:[-128,-185],r:t>1.6&&t<2.9?[64,-325]:[128,-185]},t)
+  +fat(800,955,1.45*pop(t,2.3),st>0?'sad':'smug',3*sin(t*6))+(st>0?ln(`M690 850L${L(690,910,st)} ${L(850,1060,st)}`,RED,26)+ln(`M910 850L${L(910,690,cl(st*2-1))} ${L(850,1060,cl(st*2-1))}`,RED,26):'')}
+ // 2. le ventre se remplit d'eau, le sel en rajoute
+ if(t<6.1){const u=.34*P(t,3.9,1.1)+.42*P(t,5.5,.5),sa=t>5.3,cy=905,R=158,top=cy+R-2*R*(.12+u*1.05),q=sa?Math.max(0,sin(t*22)):0;let gn='',dr='';
+  if(sa)for(let j=0;j<16;j++){const k=((t-5.4)*2.2+j/16);if(k>0){const z=k%1;gn+=rc(730-70*z+((j*37)%70)-35,790+190*z,9,9,WH,2)}}
+  for(let j=0;j<8;j++){const z=(t*.9+j/8)%1,x=j%2?1:-1,yy=640+((j*83)%360);dr+=`<g opacity="${sin(z*PI)*(t<5.4?1:.35)}">${G(L(420+x*400,420+x*175,z),L(yy,905,z),.8,pa('M0 -36Q30 2 24 18A25 25 0 0 1 -24 18Q-30 2 0 -36Z',BL),x*-50)}</g>`}
+  return man({x:420,y:gr,s:1.22,b:1.12+.3*u,face:t<4.6?'flat':'shock',l:[-150,-150],r:[150,-150]},t)+dr+`<defs><clipPath id="w"><circle cx="420" cy="${cy}" r="${R-12}"/></clipPath></defs>`+ci(420,cy,R,WH)+ci(420,cy,R-12,NV)+`<g clip-path="url(#w)">${wave(420,R,top-10,cy+R,9,'#3C8DBB',4)}${wave(420,R,top,cy+R,9,BL,-5)}${[0,1,2,3].map(j=>{const z=(t*.5+j*.27)%1;return `<g opacity=".7">${ci(345+j*50,L(cy+R,top+14,z),6+j%3*3,'#BFE3F5')}</g>`}).join('')}</g>`+lab(420,cy+18,'EAU',4.5,WH,'#16366E')
+  +(sa?G(790,725-16*q,1.25*pop(t,5.3),rc(-44,-70,88,120,WH,16)+rc(-44,-102,88,40,'#C9D3DB',14)+[-18,0,18].map(x=>ci(x,-84,5,NV)).join('')+tx(0,10,'SEL',36,RED),-140+14*sin(t*22))+gn:'')}
+ // 3. les reserves d'energie : muscles et foie
+ if(t<8.1){const f=P(t,6.4,1.1),w=sin(t*9),tank=(x,n,a,fi)=>{const id='k'+x,h=300,y0=1100;return G(x,0,1,rc(-40,y0-h-34,80,40,SL,10)+rc(-88,y0-h,176,h,SL,34)+rc(-74,y0-h+14,148,h-28,NV,24)+`<defs><clipPath id="${id}"><rect x="-74" y="${y0-h+14}" width="148" height="${h-28}" rx="24"/></clipPath></defs><g clip-path="url(#${id})">${wave(0,80,y0-14-(h-40)*fi,y0,7,YE,6)}</g>`+bolt(0,y0-h/2,1.15+.08*w))+lab(x,y0-h-84,n,a)};
+  return man({x:540,y:gr-8*Math.abs(w)*(t>7.4),s:1.12,b:1.02,face:t<6.9?'ok':'happy',l:[-158,-372-10*w],r:[158,-372+10*w]},t)+[-1,1].map(q=>G(540+q*133,gr-335,pop(t,6.7),ci(0,0,34,YE)+bolt(0,0,.45))).join('')+tank(175,'MUSCLES',6.3,.12+.82*f)+tank(905,'FOIE',6.6,.12+.82*P(t,6.8,1))}
+ // 4. le repas encore dans le ventre
+ if(t<10.85){const cx=540,cy=880,R=205,z=pop(t,8.2),pt=u=>{const L0=[[0,-190],[0,-105],[70,-80],[105,-35],[60,0],[-60,0],[-105,40],[-60,82],[60,82],[95,120],[60,160]];const k=cl(u)*(L0.length-1),i=Math.min(L0.length-2,Math.floor(k)),m=k-i;return [L(L0[i][0],L0[i+1][0],m),L(L0[i][1],L0[i+1][1],m)]};
+  const pth='M0 -210V-120Q0 -80 60 -80Q112 -74 104 -30Q96 0 50 0H-55Q-106 0 -106 41Q-106 82 -55 82H55Q100 82 98 122Q96 160 60 164';
+  const F=['burger','pizza','frites','buche','from'].map((k,j)=>{const u=cl((t-8.3)*.33+.52-j*.15),[x,y]=pt(u);return (t-8.3)*.33+.52-j*.15<0?'':it(k,x,y,.5,14*sin(t*4+j))}).join('');
+  return man({x:540,y:gr,s:1.22,b:1.22,face:t<9.4?'smug':'shock',l:[-215,-250],r:[215,-250]},t)+`<defs><clipPath id="d"><circle r="${R-14}"/></clipPath></defs>`+G(cx,cy+30,z,ln('M150 150L222 222',SL,40)+ci(0,0,R,WH)+ci(0,0,R-14,NV)+`<g clip-path="url(#d)">${ln(pth,DR,82)}${ln(pth,PK,66)}${F}</g>`)
+   +it('burger',150,760+10*sin(t*4),1.2*pop(t,8.4),-10)+it('buche',930,760+10*sin(t*4+1),1.2*pop(t,8.65),10)+it('frites',150,960+10*sin(t*4+2),1.15*pop(t,8.9),6)+it('from',930,960+10*sin(t*4+3),1.15*pop(t,9.1),-6)}
+ // 5. la graisse entre et sort toute la journee
+ if(t<14.1){const o=t>=11.8,ck=t>=12.95,b=1.9+.12*sin(t*3.2),ar=(x,c,a)=>G(x,900,pop(t,a),pa('M-86 -26H20V-62L92 0L20 62V26H-86Z',c));let B='';
+  for(let j=0;j<5;j++){const z=(t*.75+j/5)%1;B+=`<g opacity="${sin(z*PI)}">${G(L(60,400,z),1010+22*sin(z*9+j),1,ci(0,0,24,YE)+ci(-7,-7,7,'#FBE3A6'))}</g>`;if(o)B+=`<g opacity="${sin(z*PI)*P(t,11.8)}">${G(L(680,1020,z),1010+22*sin(z*9+j),1,ci(0,0,24,YE)+ci(-7,-7,7,'#FBE3A6'))}</g>`}
+  const h=(t-12.9)*300;return B+el(540,gr+2,190,16,'#0004')+fat(540,985,b,ck?'happy':'ok',2*sin(t*4))+ar(190,PK,11.05)+ar(890,'#5BD67A',11.75)+lab(200,800,'STOCKAGE',11.05,PK,WH)+lab(850,800,'DÉSTOCKAGE',11.75,'#5BD67A',NV)
+   +G(540,715,pop(t,12.9),ci(0,0,92,WH)+ci(0,0,78,NV)+[0,1,2,3].map(i=>`<g transform="rotate(${i*90})">${rc(-4,-70,8,16,WH,3)}</g>`).join('')+`<g transform="rotate(${h/6})">${ln('M0 0V-34',PK,10)}</g><g transform="rotate(${h})">${ln('M0 0V-54',WH,7)}</g>`+ci(0,0,9,RED))}
+ // 6. le bilan : le bonhomme est la balance
+ const pr=P(t,16.45,.3)*(1-P(t,17.05,.3)),pe=P(t,17.15,.4),id=t<16.4?.22*sin((t-14.2)*4):0,k=pr-pe+id,fin=t>=18.3,b=1.05+.33*pr-.13*pe,dy=62*k;
+ const pan=(x,d,ic,n,c,a)=>G(x,0,1,ln(`M0 ${730+d}L-105 ${900+d}M0 ${730+d}L105 ${900+d}`,'#C9D3DB',6)+pa(`M-125 ${898+d}H125Q105 ${954+d} 0 ${954+d}Q-105 ${954+d} -125 ${898+d}Z`,c)+ic.map((q,i)=>it(q,-46+i*92,848+d,.85*pop(t,a+i*.15))).join('')+tx(0,1010+d,n,36,WH));
+ return ln(`M200 ${730+dy}L880 ${730-dy}`,'#C9D3DB',16)+man({x:540,y:gr,s:1,b,face:fin?'wink':pr>.4?'shock':pe>.4?'happy':'ok',head:-5*k,l:[-180,-394+dy*.52],r:[180,-394-dy*.52]},t)+pan(200,dy,['burger','frites'],'Tu manges',RED,14.45)+pan(880,-dy,['shoe','halt'],'Tu dépenses','#5BD67A',14.75)
+ +(pr>.02?G(540,604,pr,rc(-150,-40,300,80,RED,40)+tx(0,15,'PRISE',44,WH)):'')+(pe>.02?G(540,604,pe,rc(-150,-40,300,80,'#5BD67A',40)+tx(0,15,'PERTE',44,NV)):'')}}];
 let C;const g=document.getElementById('g'),k=document.getElementById('k');
 function load(i){C=V[i];return document.fonts.ready.then(()=>Promise.all(['92px An','500 50px Mo','800 80px Mo'].map(f=>document.fonts.load(f))))}
 function seek(t){g.innerHTML=C.s(t)+title(C.title,t)+(t>(C.dur||8)-1.3?G(540,1452,pop(t,(C.dur||8)-1.3),(()=>{const w=C.cta.length*25+100;return rc(-w/2,-44,w,88,RED,44)+tx(0,15,C.cta,42,WH)})()):tx(540,1465,'@seme_coach',34,'#ffffffb0',500));
- let c=C.caps.filter(c=>t>=c[0]).pop(),o='',n=0;[[c[1],50,500,1200],[c[2],0,800,1268]].forEach(([s,z,w,y])=>{if(!s)return;z=z||Math.min(88,1480/s.length);const W=s.split(' ');o+=`<div class="c" style="top:${y}px;font-size:${z}px;font-weight:${w}">`+W.map(x=>{const p=c[0]==0?1:P(t,c[0]+.09*n++,.28);return `<span style="opacity:${p};filter:blur(${((1-p)*12).toFixed(1)}px);transform:translateY(${(1-p)*24}px)">${x}</span>`}).join('')+'</div>'});k.innerHTML=o}
+ let c=C.caps.filter(c=>t>=c[0]).pop(),o='',n=0;[[c[1],50,500,1200],[c[2],0,800,1268]].forEach(([s,z,w,y])=>{if(!s)return;z=z||Math.min(88,1480/s.length);const W=s.split(' ');o+=`<div class="c" style="top:${y}px;font-size:${z}px;font-weight:${w}">`+W.map(x=>{const p=c[0]==0?1:P(t,c[3]?c[3][n++]-.06:c[0]+.09*n++,c[3]?.16:.28);return `<span style="opacity:${p};filter:blur(${((1-p)*12).toFixed(1)}px);transform:translateY(${(1-p)*24}px)">${x}</span>`}).join('')+'</div>'});k.innerHTML=o}
 </script></html>
