@@ -7,6 +7,7 @@ Reels Instagram animés de 8 secondes (1080 x 1920, 30 i/s), dessinés en code.
 - `attraction/src/` : les sources (personnages, scènes, musique, rendu)
 - `archive/serie-1-texte/` : première série en texte animé, remplacée (sources seulement)
 
+- `modele-acronyme/` : modèle de texte à poser sur une vidéo filmée
 - `PILOTAGE.md` : les règles d'amélioration et le journal
 
 La publication passe par Metricool, pas par ce dépôt.

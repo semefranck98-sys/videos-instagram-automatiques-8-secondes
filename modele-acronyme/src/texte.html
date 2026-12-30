@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><style>
+@font-face{font-family:An;src:url(../../attraction/src/anton-latin-400-normal.woff2)}
+@font-face{font-family:Mo;font-weight:500;src:url(../../attraction/src/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Mo;font-weight:800;src:url(../../attraction/src/montserrat-latin-800-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;color:#fff;background:transparent}
+#v{position:absolute;inset:0;background:linear-gradient(#0B1D3Cb0,#0B1D3C45 22%,#0B1D3C45 72%,#0B1D3Cc0)}
+#a{position:absolute;left:0;width:1080px;top:700px;text-align:center;font:800 88px/1.15 Mo;text-shadow:0 4px 22px #0B1D3Ce0}
+#r{display:inline-block;margin-top:34px;padding:6px 74px 14px;background:#E42D4B;font:400 210px/1.18 An;letter-spacing:.03em;transform:rotate(-3deg);text-shadow:none;clip-path:polygon(0 0,100% 0,97% 25%,100% 50%,97% 75%,100% 100%,0 100%,3% 75%,0 50%,3% 25%)}
+#m{position:absolute;left:0;top:0}
+.l{position:absolute;display:flex;align-items:center;gap:26px;font:400 128px/1 An;letter-spacing:.02em;white-space:nowrap;text-shadow:0 4px 22px #0B1D3Ce0;transform-origin:70px 50%}
+.l b{font-size:104px;padding-top:10px;width:140px;height:146px;display:flex;align-items:center;justify-content:center;font-weight:400;background:#E42D4B;border-radius:18px;text-shadow:none}
+#p{position:absolute;top:1452px;width:1080px;text-align:center;font:500 34px Mo;opacity:.8}
+</style><div id="v"></div><div id="a"></div><div id="m"></div><div id="p">@seme_coach</div><script>
+let C,R;const $=i=>document.getElementById(i);
+async function load(c){C=c;await Promise.all(['99px An','500 34px Mo','800 88px Mo'].map(f=>document.fonts.load(f,'É')));
+ if([...c.mot].length!=c.mots.length)throw Error('Il faut un mot par lettre');
+ const sa=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ c.mots.forEach((w,i)=>{if(sa(w)[0]!=sa(c.mot)[i])throw Error(w+' ne commence pas par '+c.mot[i])});
+ $('a').innerHTML=c.accroche.map(l=>`<div>${l}</div>`).join('')+`<div id="r">${c.mot}</div>`;
+ const pas=Math.min(172,860/c.mots.length),y0=890-pas*c.mots.length/2;
+ $('m').innerHTML=c.mots.map((w,i)=>`<div class="l" style="top:${y0+i*pas}px"><b>${w[0]}</b>${w.slice(1)}</div>`).join('');
+ R=[...document.querySelectorAll('.l')];const W=Math.max(...R.map(e=>e.offsetWidth)),k=Math.min(1,860/W);R.forEach(e=>{e.style.left=(1080-W*k)/2+'px';e.k=k})}
+function seek(t){const m=t>=C.retournement&&t<C.retour;$('a').style.display=m?'none':'';$('m').style.display=m?'':'none';
+ const n=R.length,d=(C.dernierMot-C.retournement)/Math.max(1,n-1);
+ R.forEach((e,i)=>{const p=Math.max(0,Math.min(1,(t+1e-6-C.retournement-i*d)/.13));e.style.opacity=t+1e-6<C.retournement+i*d?0:1;e.style.transform=`scale(${e.k*(1+.35*(1-p)**2)})`})}
+</script></html>
