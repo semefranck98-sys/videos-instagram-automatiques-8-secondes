@@ -1,5 +1,5 @@
 // node rendre.js <config.json> <sortie.mp4> demo
-// node rendre.js <config.json> <sortie.mp4> <video.mp4> [debut:duree,debut:duree]
+// node rendre.js <config.json> <sortie.mp4> <video.mp4> [debut:duree[:vitesse],...]
 // Les plans sont mis bout a bout. Sans plans : les premieres secondes. Toujours sans son.
 const{chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),path=require('path');
 const[,,cf,out,src,plans]=process.argv,C=JSON.parse(fs.readFileSync(cf)),N=Math.round(C.duree*30),demo=src=='demo';
@@ -14,10 +14,10 @@ const fit='scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,f
 if(demo){fd=await np(path.join(__dirname,'../../attraction/src/page.html'));await fd.evaluate(()=>load(0));inp=[];fc=''}
 else{const pr=(...a)=>execFileSync('ffprobe',['-v','error',...a,'-of','csv=p=0',src]).toString().trim(),L=parseFloat(pr('-show_entries','format=duration'));
  if(/arib-std-b67|smpte2084/.test(pr('-select_streams','v:0','-show_entries','stream=color_transfer')))console.warn('ATTENTION : video HDR, convertir en SDR avant (couleurs delavees sinon)');
- const S=(plans||'0:'+C.duree).split(',').map(s=>s.split(':').map(Number));const T=S.reduce((a,s)=>a+s[1],0);
+ const S=(plans||'0:'+C.duree).split(',').map(s=>s.split(':').map(Number));const T=S.reduce((a,s)=>a+s[1]/(s[2]||1),0);
  if(Math.abs(T-C.duree)>.05)throw Error(`Les plans font ${T} s, il faut ${C.duree} s`);S.forEach(s=>{if(s[0]+s[1]>L+.05)throw Error(`Plan ${s} : la video ne fait que ${L} s`)});
  inp=S.flatMap(s=>['-ss',s[0],'-t',s[1],'-i',src]).map(String);
- fc=S.map((s,i)=>`[${i+1}:v]${fit}[s${i}];`).join('')+S.map((s,i)=>`[s${i}]`).join('')+`concat=n=${S.length}:v=1[f];[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuva420p[x];[f][x]overlay=eof_action=repeat,`}
+ fc=S.map((s,i)=>`[${i+1}:v]setpts=(PTS-STARTPTS)/${s[2]||1},${fit}[s${i}];`).join('')+S.map((s,i)=>`[s${i}]`).join('')+`concat=n=${S.length}:v=1[f];[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuva420p[x];[f][x]overlay=eof_action=repeat,`}
 const f=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v',demo?'mjpeg':'png','-r','30','-i','-',...inp,...(demo?['-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p']:['-filter_complex',fc+'format=yuv420p[o]','-map','[o]']),'-an','-c:v','libx264','-crf','17','-preset','medium','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-frames:v',String(N),'-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
 const fin=new Promise(r=>f.on('close',r));f.stdin.on('error',()=>{});
 for(let n=0;n<N;n++){const t=n/30;await p.evaluate(t=>seek(t),t);let s=await p.screenshot({omitBackground:true});

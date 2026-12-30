@@ -22,3 +22,5 @@ Le texte et les temps se changent dans `larve.json`. La vidéo sort sans son : a
 
 Même rythme : la question d'abord, puis les années qui tombent de 2,7 à 4,2 s, la dernière défilant à rebours. Le texte reste en haut, au-dessus de la personne filmée.
 Plans utilisés pour les pompes du 30/12 : `16.99:6.4,16.19:0.8` (point bas du mouvement à 2,7 s et 6,3 s, boucle sans raccord visible). Les vidéos filmées ne sont pas mises dans ce dépôt public.
+
+Version avec la montée sur les haltères : `5.4:1:1.25,6.4:2.4:4,8.8:5.8` (troisième nombre : la vitesse ; l'attente avant la première pompe est accélérée 4 fois).
