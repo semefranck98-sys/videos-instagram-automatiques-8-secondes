@@ -17,3 +17,8 @@ node rendre.js larve.json sortie.mp4 video.mp4 0:6.4,8:0.8   # plans debut:duree
 ```
 
 Le texte et les temps se changent dans `larve.json`. La vidéo sort sans son : ajouter l'audio dans Instagram, avec la montée du son sur le premier mot (2,7 s).
+
+## Variante « années » (`resolution.json`)
+
+Même rythme : la question d'abord, puis les années qui tombent de 2,7 à 4,2 s, la dernière défilant à rebours. Le texte reste en haut, au-dessus de la personne filmée.
+Plans utilisés pour les pompes du 30/12 : `16.99:6.4,16.19:0.8` (point bas du mouvement à 2,7 s et 6,3 s, boucle sans raccord visible). Les vidéos filmées ne sont pas mises dans ce dépôt public.

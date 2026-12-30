@@ -9,7 +9,7 @@ const FOND=t=>{const e=x=>x*x*(3-2*x),c=(a,b)=>e(cl((t-a)/(b-a)));
  const q=t<6.4?.5-.5*Math.cos(t*2*Math.PI/1.6):0;
  g.innerHTML=`<rect y="1230" width="1080" height="690" fill="#0B1D3C"/>`+man({x:540,y:1240+(z-1)*330,s:z,b:.95,face:t<2.7?'smug':t<6.4?'happy':'wink',hat:'band',sq:q,l:[-128,-185],r:[128,-185]},t);k.innerHTML=''};
 (async()=>{const b=await chromium.launch(),np=async f=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.error(e.message));await p.goto('file://'+f);return p};
-const p=await np(path.join(__dirname,'texte.html'));await p.evaluate(c=>load(c),C);
+const p=await np(path.join(__dirname,C.page||'texte.html'));await p.evaluate(c=>load(c),C);
 const fit='scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p';let inp,fc,fd;
 if(demo){fd=await np(path.join(__dirname,'../../attraction/src/page.html'));await fd.evaluate(()=>load(0));inp=[];fc=''}
 else{const pr=(...a)=>execFileSync('ffprobe',['-v','error',...a,'-of','csv=p=0',src]).toString().trim(),L=parseFloat(pr('-show_entries','format=duration'));

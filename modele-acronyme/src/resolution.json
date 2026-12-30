@@ -1,0 +1,13 @@
+{
+  "page": "annees.html",
+  "debut": "En 2027",
+  "ruban": "« NOUVELLE RÉSOLUTION »",
+  "suite": ["vas-tu encore te mentir", "à toi-même"],
+  "suiteA": 0.9,
+  "titre": "comme tu l’as fait en",
+  "annees": ["2026", "2025", "…", "1990"],
+  "retournement": 2.7,
+  "dernierMot": 4.2,
+  "retour": 6.4,
+  "duree": 7.2
+}

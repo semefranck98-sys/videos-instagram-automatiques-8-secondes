@@ -53,7 +53,7 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 - 28/12/2026 : défi « Tiens avec lui » (12-defi-squat, 13 secondes) avancé au 03/01 à 18 h. 07-lundi passe au lundi 04/01 à 10 h, où il tombe un vrai lundi. Test : action dès la première image, chrono, destinataire précis.
 - 29/12/2026, matin : 11-week-end-voix-off n'est pas dans les statistiques, alors que des Reels de Franck publiés le même jour, plus tard, y sont. Il n'est donc probablement pas sorti. En mode notification, le statut « publié » de Metricool ne prouve rien : seul le Reel visible dans les statistiques compte. Le garder en réserve jusqu'à la réponse de Franck. Le 28/12, Franck a publié deux Reels lui-même ; son défi filmé démarre faiblement : un défi ne suffit pas à lui seul.
 
-- 30/12/2026 : à la demande de Franck, modèle « acronyme retourné » (7,2 secondes, `modele-acronyme/`), tiré d’un Reel qu’il a enregistré. Accroche qui choque, puis chaque lettre devient une qualité ; l’accroche revient pour reboucler. Texte à nous (LARVE), sortie sans son. En attente de sa vidéo.
+- 30/12/2026 : à la demande de Franck, modèle « acronyme retourné » (7,2 secondes, `modele-acronyme/`), tiré d’un Reel qu’il a enregistré. Accroche qui choque, puis chaque lettre devient une qualité ; l’accroche revient pour reboucler. Texte à nous (LARVE), sortie sans son. Première vidéo faite avec ses pompes sur haltères et son texte : « En 2027, nouvelle résolution, vas-tu encore te mentir à toi-même, comme tu l’as fait en 2026, 2025… 1990 ? ». Non programmée.
 
 ## Prochains Reels à créer
 - À partir du 05/01 : choisir le modèle d'après la comparaison du 29/12, le tutoriel du 30/12 et le défi du 03/01.
