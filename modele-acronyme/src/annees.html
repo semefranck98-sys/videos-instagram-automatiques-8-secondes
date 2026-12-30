@@ -7,7 +7,7 @@
 #a,#m{position:absolute;left:0;width:1080px;text-align:center;text-shadow:0 4px 20px #0B1D3C}
 #a{top:262px;font:800 66px/1.18 Mo}#d{font-size:92px;line-height:1}
 .r{display:inline-block;background:#E42D4B;font-family:An;font-weight:400;text-shadow:none;clip-path:polygon(0 0,100% 0,97.5% 25%,100% 50%,97.5% 75%,100% 100%,0 100%,2.5% 75%,0 50%,2.5% 25%)}
-#a .r{white-space:nowrap;font-size:90px;line-height:1.2;padding:6px 48px 14px;margin:20px 0 26px;transform:rotate(-2deg)}
+#a .r{white-space:nowrap;font-size:87px;line-height:1.2;padding:6px 44px 14px;margin:20px 0 26px;transform:rotate(-2deg)}
 #m{top:222px;font:800 60px/1 Mo}
 .y{font:400 112px/124px An;letter-spacing:.03em;height:124px}.y.r{height:auto;font-size:136px;line-height:1.16;padding:2px 58px 12px;margin-top:6px;white-space:pre}
 #p{position:absolute;top:1492px;left:70px;font:500 34px Mo;opacity:.85;text-shadow:0 2px 10px #0B1D3C}
@@ -22,5 +22,5 @@ function seek(t){t+=1e-6;const m=t>=C.retournement&&t<C.retour;$('a').style.disp
  const f=Y.length-1,d=(C.dernierMot-C.retournement)/f;
  Y.forEach((e,i)=>{const a=C.retournement+i*d,p=cl((t-a)/.13);e.style.opacity=t<a?0:1;e.style.transform=`scale(${1+.35*(1-p)**2})`+(i==f?' rotate(-2deg)':'');
   // la derniere annee defile a rebours avant de s'arreter
-  if(i==f){const z=+C.annees[f],o=+C.annees[f-2]-1,q=cl((t-a)/.7);e.textContent=Math.round(z+(o-z)*(1-q)**1.6)+(q<1?'  ':' ?')}})}
+  if(i==f){const z=+C.annees[f],o=parseInt(C.annees[f-2])-1,q=cl((t-a)/.7);e.textContent=Math.round(z+(o-z)*(1-q)**1.6)+(q<1?'  ':' ?')}})}
 </script></html>
