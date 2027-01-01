@@ -55,5 +55,7 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 
 - 30/12/2026 : à la demande de Franck, modèle « acronyme retourné » (7,2 secondes, `modele-acronyme/`), tiré d’un Reel qu’il a enregistré. Accroche qui choque, puis chaque lettre devient une qualité ; l’accroche revient pour reboucler. Texte à nous (LARVE), sortie sans son. Première vidéo faite avec ses pompes sur haltères et son texte : « En 2027, « nouvelle résolution » : vas-tu encore te mentir à toi-même, comme tu l’as fait en 2026, 2025… 1990 ? ». Non programmée.
 
+- 01/01/2027 : explication à voix off de 36 secondes (`13-tu-le-souffles`), inspirée du mécanisme d’un Reel sur la marche : une idée reçue retournée, un voyage dans le corps, une fin qui relance. Texte, images et angle à nous. Non programmée : Franck enregistre sa voix (script dans `attraction/voix-off.md`).
+
 ## Prochains Reels à créer
 - À partir du 05/01 : choisir le modèle d'après la comparaison du 29/12, le tutoriel du 30/12 et le défi du 03/01.

@@ -105,3 +105,14 @@ T'as tenu ? Dis-moi « OUI » ou « AÏE » 👇
 Envoie-le au collègue qui dit toujours « facile ».
 
 #defi #squat #humour #coachsportif
+
+## Non programmé : 13-tu-le-souffles.mp4 (36 secondes, muet, voix ajoutée par Franck)
+Ton gras ne fond pas, il ne se transforme pas en muscle. Tu le souffles. 💨
+
+Sur 10 kilos de gras perdus, 8,4 partent dans l'air que tu expires, et le reste en eau. Mais souffler plus fort ne sert à rien : il faut bouger, et manger un peu mieux.
+
+Enregistre-le, et envoie-le à ton pote de marche 👇
+
+Source : Meerman et Brown, BMJ, 2014
+
+#marche #pertedegras #sante #coachsportif

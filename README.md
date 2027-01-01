@@ -4,6 +4,7 @@ Reels Instagram animés de 8 secondes (1080 x 1920, 30 i/s), dessinés en code.
 
 - `attraction/videos/` : les 7 Reels d'attraction prêts à publier
 - `attraction/legendes.md` : les légendes et le jour prévu pour chaque Reel
+- `attraction/voix-off.md` : le script à lire pour les Reels à voix off
 - `attraction/src/` : les sources (personnages, scènes, musique, rendu)
 - `archive/serie-1-texte/` : première série en texte animé, remplacée (sources seulement)
 
