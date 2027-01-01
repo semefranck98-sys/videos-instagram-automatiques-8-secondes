@@ -23,7 +23,7 @@ Texte validé par Franck, sous-titré mot pour mot.
 
 | Temps | À dire |
 |---|---|
-| 0 s | Voici ce qui se passe dans ton corps, à chaque fois que tu sors marcher. |
+| 0 s | Voici ce qui se passe dans ton ventre, à chaque fois que tu sors marcher. |
 | 4 s | Retour en arrière, six mois plus tôt. |
 | 6,3 s | Une part de trop le midi, un grignotage le soir. Rien d'énorme, mais chaque jour. |
 | 10,7 s | Ce surplus, ton corps ne le jette pas : il le met de côté, dans des petites poches de graisse. |
