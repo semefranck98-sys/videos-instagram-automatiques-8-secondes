@@ -118,10 +118,16 @@ Source : Meerman et Brown, BMJ, 2014
 #marche #pertedegras #sante #coachsportif
 
 ## Non programmé : 14-quand-tu-marches.mp4 (62 secondes, muet, voix ajoutée par Franck)
-Ton gras ne disparaît pas par magie : tu le souffles, pas après pas. 🚶‍♂️💨
+Où part ton gras quand tu marches ? 🚶‍♂️💨
 
-Pas besoin de courir. Marche d'un bon pas, souvent, et mange un peu mieux. C'est la répétition qui compte.
+Tes muscles ont besoin de carburant, alors ton corps puise dans ses réserves. Une fois brûlé, le gras quitte ton corps surtout par ta respiration : sur 10 kilos perdus, 8,4 partent dans ton souffle et 1,6 en eau.
 
-Ce soir, dix minutes dehors. Tu viens avec qui ? Envoie-lui 👇
+Mais soyons honnêtes : une balade ne change rien toute seule, et tu ne peux pas décider de perdre d'abord du ventre. Ce qui marche, c'est de sortir souvent, d'un pas rapide, et de manger un peu mieux.
 
-#marche #pertedegras #sante #coachsportif
+Et si tu reprends tes vieilles habitudes ? Tes cellules de graisse sont toujours là, prêtes à se remplir.
+
+Ce soir, dix minutes dehors. Envoie ça à la personne qui vient avec toi 👇
+
+Études : Meerman et Brown, BMJ, 2014. Spalding et al., Nature, 2008.
+
+#marche #pertedegras #perdreduventre #sante #coachsportif
