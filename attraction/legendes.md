@@ -116,3 +116,12 @@ Enregistre-le, et envoie-le à ton pote de marche 👇
 Source : Meerman et Brown, BMJ, 2014
 
 #marche #pertedegras #sante #coachsportif
+
+## Non programmé : 14-quand-tu-marches.mp4 (62 secondes, muet, voix ajoutée par Franck)
+Ton gras ne disparaît pas par magie : tu le souffles, pas après pas. 🚶‍♂️💨
+
+Pas besoin de courir. Marche d'un bon pas, souvent, et mange un peu mieux. C'est la répétition qui compte.
+
+Ce soir, dix minutes dehors. Tu viens avec qui ? Envoie-lui 👇
+
+#marche #pertedegras #sante #coachsportif

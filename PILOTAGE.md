@@ -57,5 +57,7 @@ Ce dépôt est public : ne jamais y écrire de chiffres du compte, de noms de cl
 
 - 01/01/2027 : explication à voix off de 36 secondes (`13-tu-le-souffles`), inspirée du mécanisme d’un Reel sur la marche : une idée reçue retournée, un voyage dans le corps, une fin qui relance. Texte, images et angle à nous. Non programmée : Franck enregistre sa voix (script dans `attraction/voix-off.md`).
 
+- 01/01/2027 : `14-quand-tu-marches` (62 secondes, muet), à la demande de Franck : même déroulé que le Reel étudié, avec le texte validé par Franck et nos dessins. Test : format long expliqué, fin qui reboucle sur la première phrase. Ne pas publier 13 et 14 à la suite, le sujet est le même.
+
 ## Prochains Reels à créer
 - À partir du 05/01 : choisir le modèle d'après la comparaison du 29/12, le tutoriel du 30/12 et le défi du 03/01.

@@ -56,6 +56,24 @@ function side(x,s,q,t,m,k){const R=Math.PI/180,a=24*q*R,b=84*q*R,c=(3+27*q)*R,A=
  +(k==2?`<g opacity="${cl((q-.4)*3)}">`+(()=>{const u=pt(-104,-10),v=pt(-104,190);return ln(`M${u[0]} ${u[1]}L${v[0]} ${v[1]}`,YE,10)})()+'</g>':'')+(k==3?el(-14,6,44+8*Math.sin(t*9),12,YE):'')
  +G(pt(0,178)[0],pt(0,178)[1],1,rc(-20,-22,40,46,SKD),dg)+G(HD[0],HD[1],1,ci(0,0,62,SK)+el(-12,6,10,15,SKD)+el(61,8,11,9,SK)+`<ellipse cx="34" cy="-4" rx="7" ry="9" fill="${NV}"/>`+ln('M20 -26L46 -24',NV,6)+(k==3&&q<.7?el(50,30,8,9,NV):ln('M34 30H52',NV,6)),dg*.35)
  +(k==9?'':G(HA[0]+14,HA[1]-6,.95,bot,dg*.5))+ln(`M${SH[0]} ${SH[1]}Q${EL[0]} ${EL[1]} ${HA[0]} ${HA[1]}`,SK,32)+ln(`M${SH[0]} ${SH[1]}L${L(SH[0],EL[0],.5)} ${L(SH[1],EL[1],.5)}`,DR,42))}
+const TAU2=PI*2;
+// dessins partages par les explications a voix off
+function outils(t){const YE='#F6C453',BL='#8FD0F0',TAU=PI*2;
+ const blob=(x,y,s,m=0,r=0)=>G(x,y,s,ci(0,0,40,'#E0A12E')+ci(0,-3,36,YE)+el(-13,-18,9,6,'#FFF3C4')+(m==2?ln('M-17 -4L-7 -4M7 -4L17 -4',NV,5):ci(-12,-4,5,NV)+ci(12,-4,5,NV))+(m==1?el(0,13,7,9,NV):ln('M-9 10Q0 18 9 10',NV,5)),r);
+ const co=(x,y,s,o=1)=>`<g opacity="${o}">`+G(x,y,s,ci(0,0,40,'#8FD0F055')+`<circle r="40" fill="none" stroke="${BL}" stroke-width="5"/>`+tx(0,10,'CO₂',28,WH))+'</g>';
+ const souffle=(x,y,n=7,v=.55,L0=420)=>Array.from({length:n},(_,i)=>{const u=(t*v+i/n)%1;return co(x+L0*u,y-130*u*u+34*sin(i*2.4)*u,.4+.75*u,cl(u*6)*cl((1-u)*3))}).join('');
+ // marcheur de profil
+ const walk=(x,y,s,o={})=>{const a=t*TAU*.85,jb=(p,c)=>{const h=28*sin(a+p),k=Math.max(0,sin(a+p+1.9))*46,r=PI/180,kx=78*sin(h*r),ky=78*Math.cos(h*r),fx=kx+72*sin((h-k)*r),fy=ky+72*Math.cos((h-k)*r);return ln(`M0 0L${kx} ${ky}L${fx} ${fy}`,c,50)+G(fx,fy+14,1,rc(-24,-14,68,28,CR,13),-k*.7)},bo=-7*Math.abs(sin(a)),b=o.b||1,
+  br=p=>{const h=34*sin(a+p)*PI/180,ex=70*sin(h),ey=70*Math.cos(h);return ln(`M0 0L${ex} ${ey}L${ex+52} ${ey+16}`,SK,30)+ln(`M0 0L${ex*.55} ${ey*.55}`,DR,42)};
+  return el(x,y+4,105*s,13*s,'#00000040')+G(x,y+bo,s,G(0,-168,1,jb(PI,SD)+jb(0,SL))+G(-8,-330,1,br(0))+el(0,-250,80,98,RED)+el(20+14*b,-226,58*b,66*b,PK)+(o.in||'')+rc(-22,-366,40,46,SKD)+G(-4,-410,1,ci(0,0,62,SK)+el(-14,6,10,15,SKD)+el(61,8,11,9,SK)+`<ellipse cx="34" cy="-4" rx="7" ry="${(t%2.3)>2.2?1:9}" fill="${NV}"/>`+ln('M20 -26L46 -24',NV,6)+(o.ouf?el(54,32,9,8,NV):ln('M30 28Q42 38 52 26',NV,6)))+G(-8,-330,1,br(PI)))};
+ const rue=v=>{let o='';for(let i=0;i<4;i++){const X=((i*380-t*v)%1520+1520)%1520-200;o+=G(X,gr,1,rc(-9,-150,18,150,'#16324A')+ci(0,-190,72,'#16324A')+ci(-44,-150,46,'#16324A')+ci(44,-150,46,'#16324A'))}for(let i=0;i<8;i++){const X=((i*170-t*v*1.5)%1360+1360)%1360-140;o+=rc(X,gr+26,80,8,'#ffffff24',4)}return o};
+ // garde-manger : n gouttes rangees, o = ouverture des portes
+ const gm=(x,y,s,n,o,nu=0)=>{let i=rc(-170,-470,340,470,'#4A2A1E',18)+rc(-150,-450,300,430,'#2A1712',8);for(let j=0;j<12;j++){const p=j<n-nu?cl(n-nu-j):0;i+=blob(-96+(j%4)*64,-348+Math.floor(j/4)*138,.72*bk(p),o<.3?2:0)}
+  for(const q of[-312,-174,-36])i+=rc(-150,q,300,14,'#7A4A33');
+  const pt=d=>{const w=150*Math.abs(Math.cos(o*PI*.62))+10*o,X=d<0?-150:150;const W=o<.8?w:w+20;return o>=.8?rc(d<0?-150-W:150,-450,W,430,'#8C573C',6):rc(d<0?X:X-w,-450,w,430,'#8C573C',6)+ci(d<0?X+w-16:X-w+16,-235,9,YE)};
+  return G(x,y,s,i+(o<.98?pt(-1)+pt(1):pt(-1)+pt(1))+tx(0,-490,'RÉSERVE',38,WH))};
+ const flamme=(x,y,s)=>G(x,y,s*(1+.06*sin(t*17)),pa('M0 90C-70 90 -84 20 -44 -24C-40 4 -22 8 -20 -12C-22 -60 6 -84 26 -104C20 -62 74 -28 70 30C68 70 40 90 0 90Z','#FF7A2E')+pa('M2 84C-36 84 -42 44 -16 16C-10 32 4 30 6 8C34 26 42 84 2 84Z',YE),3*sin(t*11));
+ return{YE,BL,TAU,blob,co,souffle,walk,rue,gm,flamme}}
 const V=[
 {n:'01-balance',title:[['MOI, SUR LA BALANCE'],['APRÈS NOËL','r',116]],caps:[[0,'Je monte sur la balance…',''],[1.1,'j’enlève','le bonnet,'],[2.4,'j’enlève','les chaussures,'],[3.7,'je rentre','le ventre…'],[4.9,'','Toujours +2 kilos.'],[6,'Respire,','c’est surtout de l’eau.']],cta:'Envoie à ton pote',
 s(t){const sh=t>4.9&&t<5.5?6*sin(t*70):0,su=P(t,3.7)*(1-P(t,4.9,.2)),v=t<2.9?'+2,4':'+2,3',h=P(t,1.2,.7),q=P(t,2.5,.7);
@@ -132,21 +150,7 @@ s(t){const end=t>=10,left=Math.max(0,10-t),n=Math.ceil(left),YE='#F6C453',sh=(3+
  const w=sin(t*9);return man({x:440,y:gr-20*Math.abs(w)*(t>11?1:0),s:1.18,b:1.05,face:t<11?'shock':'happy',sq:t<11?.5:0,l:t<11?[-75,-150]:[-150,-400+20*w],r:t<11?[75,-150]:[150,-400-20*w]},t)+G(840,665,pop(t,10),ci(0,0,140,'#5BD67A')+ln('M-62 4L-16 52L66 -46',WH,28))+sloth(850,gr-150,1.05,t)}},
 // 13 : explication a voix off (script dans attraction/voix-off.md)
 {n:'13-tu-le-souffles',dur:36,title:[['TON GRAS NE FOND PAS'],['TU LE SOUFFLES','r',116]],caps:[[0,'Ton gras ne fond pas.','Tu le souffles.'],[3.4,'Ton ventre,','c’est un garde-manger.'],[5.6,'Le surplus','part en réserve.'],[7.4,'Sur le canapé,','elle bouge à peine.'],[10.8,'Tu marches ?','La porte s’ouvre.'],[14.6,'Direction tes muscles,','et ça brûle.'],[19,'Sur 10 kilos de gras,','8,4 sortent en soufflant.'],[22.8,'Le reste ?','De l’eau.'],[24.4,'Souffler sur ton canapé','ne marche pas.'],[27.4,'','Il faut bouger.'],[29,'Une balade ?','Invisible.'],[31,'Cent balades et une','assiette correcte ? Si.'],[33.6,'Alors,','tu marches où ?']],cta:'Envoie à ton pote de marche',
-s(t){const YE='#F6C453',BL='#8FD0F0',TAU=PI*2;
- const blob=(x,y,s,m=0,r=0)=>G(x,y,s,ci(0,0,40,'#E0A12E')+ci(0,-3,36,YE)+el(-13,-18,9,6,'#FFF3C4')+(m==2?ln('M-17 -4L-7 -4M7 -4L17 -4',NV,5):ci(-12,-4,5,NV)+ci(12,-4,5,NV))+(m==1?el(0,13,7,9,NV):ln('M-9 10Q0 18 9 10',NV,5)),r);
- const co=(x,y,s,o=1)=>`<g opacity="${o}">`+G(x,y,s,ci(0,0,40,'#8FD0F055')+`<circle r="40" fill="none" stroke="${BL}" stroke-width="5"/>`+tx(0,10,'CO₂',28,WH))+'</g>';
- const souffle=(x,y,n=7,v=.55,L0=420)=>Array.from({length:n},(_,i)=>{const u=(t*v+i/n)%1;return co(x+L0*u,y-130*u*u+34*sin(i*2.4)*u,.4+.75*u,cl(u*6)*cl((1-u)*3))}).join('');
- // marcheur de profil
- const walk=(x,y,s,o={})=>{const a=t*TAU*.85,jb=(p,c)=>{const h=28*sin(a+p),k=Math.max(0,sin(a+p+1.9))*46,r=PI/180,kx=78*sin(h*r),ky=78*Math.cos(h*r),fx=kx+72*sin((h-k)*r),fy=ky+72*Math.cos((h-k)*r);return ln(`M0 0L${kx} ${ky}L${fx} ${fy}`,c,50)+G(fx,fy+14,1,rc(-24,-14,68,28,CR,13),-k*.7)},bo=-7*Math.abs(sin(a)),b=o.b||1,
-  br=p=>{const h=34*sin(a+p)*PI/180,ex=70*sin(h),ey=70*Math.cos(h);return ln(`M0 0L${ex} ${ey}L${ex+52} ${ey+16}`,SK,30)+ln(`M0 0L${ex*.55} ${ey*.55}`,DR,42)};
-  return el(x,y+4,105*s,13*s,'#00000040')+G(x,y+bo,s,G(0,-168,1,jb(PI,SD)+jb(0,SL))+G(-8,-330,1,br(0))+el(0,-250,80,98,RED)+el(20+14*b,-226,58*b,66*b,PK)+(o.in||'')+rc(-22,-366,40,46,SKD)+G(-4,-410,1,ci(0,0,62,SK)+el(-14,6,10,15,SKD)+el(61,8,11,9,SK)+`<ellipse cx="34" cy="-4" rx="7" ry="${(t%2.3)>2.2?1:9}" fill="${NV}"/>`+ln('M20 -26L46 -24',NV,6)+(o.ouf?el(54,32,9,8,NV):ln('M30 28Q42 38 52 26',NV,6)))+G(-8,-330,1,br(PI)))};
- const rue=v=>{let o='';for(let i=0;i<4;i++){const X=((i*380-t*v)%1520+1520)%1520-200;o+=G(X,gr,1,rc(-9,-150,18,150,'#16324A')+ci(0,-190,72,'#16324A')+ci(-44,-150,46,'#16324A')+ci(44,-150,46,'#16324A'))}for(let i=0;i<8;i++){const X=((i*170-t*v*1.5)%1360+1360)%1360-140;o+=rc(X,gr+26,80,8,'#ffffff24',4)}return o};
- // garde-manger : n gouttes rangees, o = ouverture des portes
- const gm=(x,y,s,n,o,nu=0)=>{let i=rc(-170,-470,340,470,'#4A2A1E',18)+rc(-150,-450,300,430,'#2A1712',8);for(let j=0;j<12;j++){const p=j<n-nu?cl(n-nu-j):0;i+=blob(-96+(j%4)*64,-348+Math.floor(j/4)*138,.72*bk(p),o<.3?2:0)}
-  for(const q of[-312,-174,-36])i+=rc(-150,q,300,14,'#7A4A33');
-  const pt=d=>{const w=150*Math.abs(Math.cos(o*PI*.62))+10*o,X=d<0?-150:150;const W=o<.8?w:w+20;return o>=.8?rc(d<0?-150-W:150,-450,W,430,'#8C573C',6):rc(d<0?X:X-w,-450,w,430,'#8C573C',6)+ci(d<0?X+w-16:X-w+16,-235,9,YE)};
-  return G(x,y,s,i+(o<.98?pt(-1)+pt(1):pt(-1)+pt(1))+tx(0,-490,'RÉSERVE',38,WH))};
- const flamme=(x,y,s)=>G(x,y,s*(1+.06*sin(t*17)),pa('M0 90C-70 90 -84 20 -44 -24C-40 4 -22 8 -20 -12C-22 -60 6 -84 26 -104C20 -62 74 -28 70 30C68 70 40 90 0 90Z','#FF7A2E')+pa('M2 84C-36 84 -42 44 -16 16C-10 32 4 30 6 8C34 26 42 84 2 84Z',YE),3*sin(t*11));
+s(t){const{YE,BL,TAU,blob,co,souffle,walk,rue,gm,flamme}=outils(t);
  if(t<3.4)return rue(260)+walk(400,gr,1.16,{b:1.15,ouf:1})+souffle(490,gr-438,6,.6,430);
  if(t<7.4){const I=['pizza','beer','burger','chips','crois','frites','burger','pizza'];let o=gm(730,gr,1.06,cl((t-3.9)/3.1)*12,1);I.forEach((k,j)=>{const u=cl((t-3.5-j*.4)/.75);if(u>0&&u<1)o+=it(k,L(170,690,u),L(930,800,u)-230*sin(u*PI),1.15*(1-.45*u),200*u)});
   return man({x:215,y:gr,s:.95,b:1+.2*P(t,4,3),face:'happy',l:[-128,-185],r:[150,-330+30*sin(t*8)]},t)+o}
@@ -163,9 +167,73 @@ s(t){const YE='#F6C453',BL='#8FD0F0',TAU=PI*2;
  if(t<29){const g=t>=27.4;if(g)return rue(300)+walk(430,gr,1.16,{b:1.1,ouf:1})+souffle(520,gr-438,6,.7,420)+G(850,1000,pop(t,27.5),ci(0,0,74,'#5BD67A')+ln('M-32 2L-8 27L34 -24',WH,16));
   const w=Math.abs(sin(t*7));return sofa(470,gr,1.05)+man({x:360+3*sin(t*50),y:gr-8,s:1.02,leg:95,b:1.15+.08*w,face:'shock',l:[-90,-225],r:[80,-215]},t)+sloth(625,gr-215,1.05,t)+[-1,1].map(d=>[0,1,2].map(j=>{const u=(t*1.6+j/3)%1;return ln(`M${360+d*(30+120*u)} ${690+20*j}h${d*34}`,`rgba(255,255,255,${.8*(1-u)})`,8)}).join('')).join('')+G(930,660,pop(t,25),ci(0,0,92,RED)+ln('M-36 -36L36 36M36 -36L-36 36',WH,20))+bub(660,800,['Ça marche pas.'],pop(t,25.7),1,36)}
  if(t<33.6){const n=t<31?1:Math.round(1+99*cl((t-31)/1.7)),q=n/100;let o='';for(let j=0;j<100;j++)o+=rc(585+(j%10)*41,560+Math.floor(j/10)*41,33,33,j<n?RED:'#ffffff1c',8);return man({x:290,y:gr,s:1.12,b:1.22-.34*q,face:t<31?'flat':t<32.4?'ok':'happy',l:q==1?[-150,-430]:[-128,-185],r:q==1?[150,-430]:[128,-185]},t)+o+tx(787,1085,n+(n>1?' balades':' balade'),62,WH)}
- return rue(280)+walk(440,gr,1.16,{b:.9,ouf:t<34.2})+souffle(530,gr-438,6,.6,400)}}];
+ return rue(280)+walk(440,gr,1.16,{b:.9,ouf:t<34.2})+souffle(530,gr-438,6,.6,400)}},
+// 14 : le trajet du gras, sous-titres mot pour mot (texte valide par Franck). Les temps viennent de la longueur des phrases.
+(()=>{const F=[['Voici ce qui se passe','dans ton corps,'],['à chaque fois que','tu sors marcher.',.35],
+['Retour en arrière,','six mois plus tôt.',.3],['Une part de trop','le midi,'],['un grignotage','le soir.',.15],['Rien d’énorme,','mais chaque jour.',.25],
+['Ce surplus, ton corps','ne le jette pas :'],['il le met de côté, dans des','petites poches de graisse.',.25],['','Elles grossissent,'],['et ton tour de taille','suit.',.4],
+['Et puis un soir,','tu sors.',.3],['Tes jambes réclament','du carburant.',.2],['Ton corps','donne l’ordre :'],['on ouvre','la réserve.',.2],['Le gras passe','dans le sang,'],['direction','les muscles.',.3],
+['Les premières minutes, c’est','surtout le sucre qui y passe.',.2],['Continue, et la part','du gras augmente.',.35],
+['Une fois brûlé,','il va où ?',.45],['','Tu l’expires.',.3],['Sur dix kilos, plus de huit','s’en vont dans ton souffle.',.2],['Le reste,','c’est de l’eau.',.35],
+['Il y a aussi le gras','que tu ne vois pas,'],['autour','de tes organes.',.2],['C’est lui','le plus risqué.',.25],['Et lui aussi','recule,'],['quand tu marches','vite et souvent.',.35],
+['Après une sortie,','le miroir ne dit rien.',.25],['Après trois mois,','ton pantalon, si.',.35],['Mais tes poches de graisse','sont toujours là,'],['','juste vides.',.3],['Reprends tes','vieilles habitudes,'],['et elles','se remplissent.',.35],
+['Alors ce soir,','dix minutes dehors,'],['','et…',.1]];
+const DUR=62,w=F.map(f=>Math.max(.75,(f[0].length+f[1].length)/15.5)+(f[2]||0)),k=DUR/w.reduce((a,b)=>a+b,0),T=[0];w.forEach((x,i)=>T.push(T[i]+x*k));
+return {n:'14-quand-tu-marches',dur:DUR,T,titreFin:T[2],title:[['CE QUI SE PASSE'],['QUAND TU MARCHES','r',112]],caps:F.map((f,i)=>[+T[i].toFixed(3),f[0],f[1]]),
+s(t){const{YE,BL,blob,walk,flamme,co}=outils(t>=T[33]?t-DUR:t),p=(i,d=0)=>t>=T[i]+d,u=(i,d=1,o=0)=>cl((t-T[i]-o)/d);
+ const nuit=v=>{const t0=t>=T[33]?t-DUR:t;let o=ci(880,650,62,'#F6E7B0')+ci(908,632,54,'#142B42');for(let i=0;i<14;i++)o+=ci(60+((i*263)%980),330+((i*97)%330),2.5+i%3,'#ffffff90');for(let i=0;i<4;i++){const X=((i*380-t0*v)%1520+1520)%1520-200;o+=G(X,gr,1,rc(-7,-330,14,330,'#2B4257')+rc(-7,-336,80,12,'#2B4257')+el(72,-318,30,12,YE)+pa('M50 -310H94L150 0H-6Z','#F6C4531c'))}for(let i=0;i<8;i++){const X=((i*170-t0*v*1.5)%1360+1360)%1360-140;o+=rc(X,gr+26,80,8,'#ffffff24',4)}return o};
+ // coupe de la peau : q remplissage des poches, o ouverture, m humeur
+ const coupe=(q,o={})=>{const y1=L(620,470,q),y2=870,y3=960;let wv=`M0 ${y1}`;for(let x=0;x<=1080;x+=90)wv+=`Q${x+22} ${y1-10*(x/90%2?1:-1)} ${x+90} ${y1}`;
+  let s=rc(0,y1+20,1080,y2-y1-20,'#3A2118')+pa(wv+`V${y1+62}H0Z`,SKD)+pa(wv+`V${y1+24}H0Z`,SK);
+  for(let j=0;j<18;j++){const c=j%6,r=Math.floor(j/6),h=(y2-y1-62)/3,x=90+c*180+(r%2?50:-40),y=y1+62+h*(r+.5)+4*sin(t*2+j),R=Math.min(1.35,h/78),f=.38+.72*q;s+=`<circle cx="${x}" cy="${y}" r="${44*R}" fill="#F6C45322" stroke="#F3D59A" stroke-width="5" ${o.ouv?`stroke-dasharray="${44*R*5.1} 60" transform="rotate(${90+j*9} ${x} ${y})"`:''}/>`+blob(x,y,R*f*(1-(o.vide||0)*.45*((j%3)/2+.4)),o.m??0)}
+  s+=rc(0,y2,1080,y3-y2,'#7E1428')+rc(0,y2+12,1080,y3-y2-24,RED);for(let j=0;j<12;j++){const X=((j*149+t*190)%1240)-80;s+=el(X,y2+28+((j*37)%36),24,13,DR)}
+  s+=rc(0,y3,1080,gr+20-y3,'#9C2038');for(let j=0;j<4;j++)s+=rc(0,y3+10+j*45,1080,32,'#C93550',14);return s};
+ const pile=(x,y,s,a,r=0)=>G(x,y,pop(t,a)*s,rc(-170,-38,340,76,NV,38)+tx(0,13,r||'',34,WH));
+ // 0-1 marche, puis zoom dans le ventre (meme decor que la fin, pour reboucler)
+ if(t<T[2]){const z=1+5*P(t,T[2]-.75,.75)**2;return `<g transform="translate(540 ${L(820,820,1)}) scale(${z}) translate(-565 -872)">`+nuit(260)+walk(540,gr,1.16,{b:1.15,in:`<g transform="translate(28 -226)">`+[[-22,-26],[20,-22],[-26,14],[16,20],[44,2]].map(a=>blob(a[0],a[1],.44,2)).join('')+'</g>'})+'</g>'+`<g opacity="${P(t,T[2]-.75,.3)}">${rc(0,1160,1080,760,'#0A1C2E')}</g>`}
+ // 2 rembobinage
+ if(t<T[3]){const a=t-T[2],m=['JANV.','DÉC.','NOV.','OCT.','SEPT.','AOÛT','JUIL.'],i=Math.min(6,Math.floor(a*4.5)),b=.6+.4*Math.abs(sin(t*9));let o='';for(let j=0;j<22;j++)o+=rc(0,((j*89+t*900)%860)+290,1080,4,'#ffffff12');
+  return o+`<g opacity="${b}">`+[0,1].map(j=>pa(`M${470-j*130+130} 360V500L${470-j*130+20} 430Z`,WH)).join('')+'</g>'+cal(540,820,2.5,m[i],i<1?'2027':'2026',5*sin(t*22)*(i<6)).replace('font-size="78"','font-size="54"')}
+ // 3-5 un peu trop, chaque jour
+ if(t<T[6]){const s=p(4),n=Math.round(1+179*u(5,T[6]-T[5]-.3)),e=Math.abs(sin(t*7)),b=.9+.12*u(3,T[6]-T[3]);let o='';
+  if(p(5))['pizza','chips','burger','beer','frites','crois'].forEach((k,j)=>{const v=(t*1.6+j/6)%1;o+=it(k,540+(j%2?1:-1)*(330-60*v),420+560*v,.9*sin(v*PI),200*v)});
+  return rc(0,gr,1080,8,'#ffffff18')+o+man({x:p(5)?540:400,y:gr,s:1.35,b,face:p(5)?'flat':'happy',l:p(5)?[-128,-185]:[-60,-240-90*e],r:p(5)?[128,-185]:[60,-240-90*e],hold:p(5)?'':it(s?'chips':'pizza',0,-250-90*e,1)},t)
+   +(p(5)?cal(880,480,1.35,'JOUR',n,5):G(850,560,pop(t,T[s?4:3]),ci(0,0,120,s?'#16366E':'#F6C453')+(s?it('moon',0,0,1.15):[...Array(8)].map((_,j)=>rc(-7,-176,14,36,YE,7).replace('/>',` transform="rotate(${j*45+t*20})"/>`)).join(''))+tx(0,210,s?'LE SOIR':'LE MIDI',44,WH)))}
+ // 6-8 les poches
+ if(t<T[9]){const q=.12+.25*u(7,T[8]-T[7])+.5*u(8,T[9]-T[8]);let o='';if(!p(8))for(let j=0;j<9;j++){const v=cl((t-T[6]-j*.33)/1.3);if(v>0&&v<1)o+=v<.5?G(L(-60,160+j*95,v*2),915,.9,blob(0,0,.7,1)):blob(160+j*95,L(915,740,v*2-1),.7,1)}
+  return coupe(q,{m:p(8)?0:2})+o+pile(540,380,1.25,T[7]+.5,'POCHES DE GRAISSE')}
+ // 9 tour de taille
+ if(t<T[10]){const q=u(9,1);return man({x:540,y:gr,s:1.55,b:.95+.33*q,face:q<.6?'ok':'shock'},t)+ln(`M${540-125-38*q} 905Q540 ${955} ${540+125+38*q} 905`,YE,26)+ln(`M${540-125-38*q} 905Q540 ${955} ${540+125+38*q} 905`,NV,26).replace('stroke-linecap="round"','stroke-dasharray="4 22"')+G(890,520,pop(t,T[9]+.2),tx(0,0,'+'+Math.round(1+8*q)+' cm',80,YE))}
+ // 10-11 la marche du soir
+ if(t<T[12]){const c=p(11),g=c?.5+.5*sin(t*9):0;return nuit(260)+(c?el(400,1040,120,120,`rgba(246,196,83,${.18+.2*g})`):'')+walk(400,gr,1.35,{b:1.2})+(c?G(770,790,pop(t,T[11]),rc(-170,-120,400,210,WH,40)+pa('M-120 80L-190 150L-60 88Z',WH)+rc(-112,-72,90,128,RED,12)+rc(-96,-56,58,40,WH,6)+ln('M-22 -40Q16 -40 14 0V20Q14 40 30 40Q46 40 44 20V-30L22 -52',NV,10)+tx(140,0,'0 %',60,RED)+tx(140,46,'PLEIN ?',32,NV)):'')}
+ // 12-15 l'ordre, l'ouverture, le sang
+ if(t<T[16]){const op=p(13),v=u(14,T[16]-T[14]);let o='';if(!p(13,.2))for(let j=0;j<6;j++){const X=((j*210+(t-T[12])*900)%1300)-100;o+=G(X,915,1.1,pa('M8 -34L-22 6H-2L-8 34L22 -8H2Z',YE))}
+  if(op)for(let j=0;j<16;j++){const a=(t-T[13]-j*.24),f=a/.7;if(a>0){const X=80+((j*211)%900);if(f<1)o+=blob(X,L(700,912,f*f),.62,1);else{const x2=X+(a-.7)*330;if(x2<1160)o+=blob(x2,912+8*sin(t*6+j),.62,0)}}}
+  return coupe(.87-.3*v,{ouv:op,m:op?1:2,vide:v})+o+(op?'':pile(540,370,1.25,T[12]+.1,'ON OUVRE !'))+(p(15)?G(540,370,pop(t,T[15]),rc(-250,-46,500,92,NV,46)+tx(-34,13,'VERS LES MUSCLES',36,WH)+ln('M186 0H222m-16 -16l16 16l-16 16',YE,8)):'')}
+ // 16-17 sucre puis gras
+ if(t<T[18]){const q=.12+.6*u(17,T[18]-T[17]-.5);let o=rc(0,300,1080,140,'#7E1428')+rc(0,316,1080,108,RED);for(let j=0;j<12;j++){const X=((j*149+t*190)%1240)-80;o+=el(X,336+((j*37)%66),26,14,DR)}o+=rc(0,440,1080,gr-440+10,'#9C2038');for(let j=0;j<13;j++)o+=rc(0,450+j*53,1080,40,'#B92C46',18);
+  for(let j=0;j<3;j++){const X=200+j*340;for(let i=0;i<4;i++){const v=(t*.7+i/4+j*.13)%1,g=((i*3+j*5)%8)/8<q;o+=G(X+90*sin(i*2+j)*(1-v),L(370,740,v*v),1-.5*v,g?blob(0,0,.95,v>.5?1:0):G(0,0,1,rc(-28,-28,56,56,WH,8)+rc(-28,-28,56,16,'#DCE6EE',8)+ci(-10,8,4,NV)+ci(10,8,4,NV),t*60+i*40))}o+=ci(X,810,118,NV)+flamme(X,815,.95)}
+  return o+G(540,1040,1,rc(-430,-74,860,150,NV,30)+tx(-400,-26,'SUCRE',38,WH,800,'start')+tx(400,-26,'GRAS',38,YE,800,'end')+rc(-400,-4,800,52,YE,26)+rc(-400,-4,800*(1-q),52,WH,26))}
+ // 18-21 le souffle
+ if(t<T[22]){const ex=p(19),kg=p(20),e=p(21),b='';let o=G(kg?250:330,kg?740:700,kg?2.5:3.2,rc(-24,52,48,80,SKD)+pa(kg?'M-96 156Q-86 98 0 96Q86 98 96 156Z':'M-100 134Q-86 92 0 90Q86 92 100 134Z',RED)+ci(0,0,62,SK)+el(-14,6,10,15,SKD)+el(61,8,11,9,SK)+`<ellipse cx="34" cy="-4" rx="7" ry="9" fill="${NV}"/>`+ln(ex?'M20 -26L46 -24':'M18 -32Q32 -40 46 -28',NV,6)+(ex?el(55,32,8,9,NV):ln('M36 32H52',NV,6)));
+  if(ex)for(let i=0;i<9;i++){const v=(t*.6+i/9)%1;if(t-T[19]>v*1.6)o+=co((kg?410:530)+(kg?560:500)*v,(kg?815:800)-170*v*v+40*sin(i*2.4)*v,.45+(kg?.7:1.2)*v,cl(v*6)*cl((1-v)*3))}else o+=G(820,620,pop(t,T[18]+.4),tx(0,0,'?',330,YE));
+  if(kg){for(let j=0;j<10;j++){const x=520+(j%5)*108,y=930+Math.floor(j/5)*112,d=t>=T[20]+.5+j*.2&&j<8,h=j==8&&t>T[20]+2.1;o+=rc(x-46,y-46,92,92,d?BL:YE,16)+(h?rc(x-46,y-46,37,92,BL,12):'')+(e&&j>7?G(x+(h?16:0),y,pop(t,T[21]+(j-8)*.15),pa('M0 -34C16 -8 28 6 28 20A28 28 0 0 1 -28 20C-28 6 -16 -8 0 -34Z','#2F7FD0')):h?'':tx(x,y+12,d?'CO₂':'1 kg',30,NV))}o+=tx(736,560,e?'1,6 kg d’eau':'8,4 kg',e?76:120,e?'#5AA9F0':BL)}return o}
+ // 22-26 le gras cache autour des organes
+ if(t<T[27]){const q=p(25)?1-.72*u(25,T[27]-T[25]-.4):1,al=p(24)&&!p(25),vu=P(t,T[22]+.9,.6);
+  let c=`<g transform="translate(540 1140) scale(.8) translate(-540 -1140)">`+ln('M230 430Q60 620 96 900',SK,92)+ln('M850 430Q1020 620 984 900',SK,92)+ln('M236 424Q150 520 120 610',DR,124)+ln('M844 424Q930 520 960 610',DR,124)+rc(480,240,120,110,SKD)+G(540,190,2.05,ci(0,0,62,SK)+face(p(26,.6)?'happy':p(24)?'shock':p(25)?'ok':'flat',t))+pa('M290 330Q540 270 790 330Q930 420 930 740Q900 1040 790 1140H290Q180 1040 150 740Q150 420 290 330Z',RED);
+  c+=`<g opacity="${vu}">`+pa('M540 400C760 400 830 560 830 740C830 960 700 1090 540 1090C380 1090 250 960 250 740C250 560 320 400 540 400Z','#3A1220')+pa('M360 560Q420 470 620 490Q740 500 720 570Q690 650 560 640Q400 640 360 560Z','#8E2B33')+ln('M420 730H650Q690 730 690 770Q690 810 650 810H430Q390 810 390 850Q390 890 430 890H650Q690 890 690 930Q690 970 650 970H460',PK,58)+ln('M420 730H650Q690 730 690 770Q690 810 650 810H430Q390 810 390 850Q390 890 430 890H650Q690 890 690 930Q690 970 650 970H460','#F7A3B5',14);
+  for(let j=0;j<18;j++){const A=j/18*TAU2,R=1+.05*sin(t*3+j),x=540+232*R*Math.cos(A),y=745+282*R*sin(A),z=p(23)?1:.9;c+=G(x+(540-x)*.03,y,z*(.5+.95*q)*(al?1+.07*sin(t*16+j):1),ci(0,0,40,'#E0A12E')+ci(0,-3,36,al?'#FF9A3C':YE)+ln('M-20 -14L-6 -7M20 -14L6 -7',NV,5)+ci(-12,0,5,NV)+ci(12,0,5,NV)+ln(q<.8?'M-10 17Q0 9 10 17':'M-9 14H9',NV,5))}
+  return c+'</g></g>'+(al?G(540,830,pop(t,T[24]),pa('M0 -130L140 110H-140Z',YE)+ln('M0 -130L140 110H-140Z',YE,28)+rc(-13,-58,26,96,NV,13)+ci(0,76,17,NV)):'')+(p(26)?G(540,1060,pop(t,T[26]),rc(-210,-70,420,130,NV,40)+it('shoe',-110+18*sin(t*12),0,.95)+it('shoe',20+18*sin(t*12+3),0,.95)+ln('M110 -24L140 0L110 24M146 -24L176 0L146 24',YE,10)):'')}
+ // 27 miroir, 28 pantalon
+ if(t<T[28])return rc(560,330,430,790,'#8C573C',40)+rc(590,360,370,730,'#9CC3DA',24)+ln('M640 480L760 390M640 560L840 400','#ffffff70',12)+man({x:775,y:1080,s:1.05,b:1.2,face:'flat'},t)+man({x:290,y:gr,s:1.25,b:1.2,face:t>T[27]+1.2?'sad':'ok',head:5*sin(t*2)},t)+bub(790,520,['…'],pop(t,T[27]+.9),0,70);
+ if(t<T[29]){const v=u(28,1,.5);return man({x:470,y:gr,s:1.5,b:1.2-.36*v,face:v<.9?'ok':'happy',l:[-118,-150],r:[118,-150]},t)+(v>0?ln(`M${470-135} 940Q470 ${985+20*v} ${470+135} 940`,SL,44)+ln(`M${470-135} 922V960M${470+135} 922V960`,YE,12)+ln(`M${470+150} 940h${70*v}m-20 -18l20 18l-20 18`,YE,10):'')+cal(860,520,1.5,'MOIS',Math.min(3,1+Math.floor((t-T[28])*2.2)),5)}
+ // 29-32 elles restent
+ if(t<T[33]){const r=u(32,T[33]-T[32]-.3),b=p(31);let o='';if(b)for(let j=0;j<9;j++){const v=cl((t-T[31]-j*.3)/1.1);if(v>0&&v<1)o+=it(['pizza','burger','chips','beer','frites'][j%5],120+((j*283)%840),L(300,900,v*v),.95*(1-.5*v),180*v)}
+  return coupe(.02+.85*r,{m:b?(r>.1?0:1):2,vide:b?.8*(1-r):.8})+o+(p(30)&&!b?G(540,400,pop(t,T[30]),rc(-130,-50,260,100,NV,50)+tx(0,18,'VIDES',52,WH)):'')}
+ // 33-34 on ressort, meme image que le debut
+ const d=P(t,T[33]+.5,1);return `<g transform="translate(-25 -52)">`+nuit(260)+`</g>`+(d<1?G(L(250,-260,d),gr-52,1,rc(-140,-620,280,620,'#8C573C',10)+rc(-110,-590,220,590,YE,6)):'')+walk(515,gr-52,1.16,{b:1.15,in:`<g opacity="${u(34,.5)}">`+`<g transform="translate(28 -226)">`+[[-22,-26],[20,-22],[-26,14],[16,20],[44,2]].map(a=>blob(a[0],a[1],.44,2)).join('')+'</g>'+'</g>'})+(p(33,.3)&&!p(34)?G(800,560,pop(t,T[33]+.4),ci(0,0,110,WH)+ci(0,0,92,NV)+ln(`M0 0L0 -64M0 0L${46*sin(t*2)} ${-46*Math.cos(t*2)}`,WH,10)+tx(0,180,'10 MIN',52,YE)):'')}}})()];
 let C;const g=document.getElementById('g'),k=document.getElementById('k');
 function load(i){C=V[i];return document.fonts.ready.then(()=>Promise.all(['92px An','500 50px Mo','800 80px Mo'].map(f=>document.fonts.load(f))))}
-function seek(t){g.innerHTML=C.s(t)+title(C.title,t)+(t>(C.dur||8)-1.3?G(540,1452,pop(t,(C.dur||8)-1.3),(()=>{const w=C.cta.length*25+100;return rc(-w/2,-44,w,88,RED,44)+tx(0,15,C.cta,42,WH)})()):tx(540,1465,'@seme_coach',34,'#ffffffb0',500));
+function seek(t){g.innerHTML=C.s(t)+(C.titreFin&&t>=C.titreFin?'':title(C.title,t))+(C.cta&&t>(C.dur||8)-1.3?G(540,1452,pop(t,(C.dur||8)-1.3),(()=>{const w=C.cta.length*25+100;return rc(-w/2,-44,w,88,RED,44)+tx(0,15,C.cta,42,WH)})()):tx(540,1465,'@seme_coach',34,'#ffffffb0',500));
  let c=C.caps.filter(c=>t>=c[0]).pop(),o='',n=0;[[c[1],50,500,1200],[c[2],0,800,1268]].forEach(([s,z,w,y])=>{if(!s)return;z=z||Math.min(88,1480/s.length);const W=s.split(' ');o+=`<div class="c" style="top:${y}px;font-size:${z}px;font-weight:${w}">`+W.map(x=>{const p=c[0]==0?1:P(t,c[0]+.09*n++,.28);return `<span style="opacity:${p};filter:blur(${((1-p)*12).toFixed(1)}px);transform:translateY(${(1-p)*24}px)">${x}</span>`}).join('')+'</div>'});k.innerHTML=o}
 </script></html>

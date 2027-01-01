@@ -16,3 +16,26 @@
 | 33,6 à 36 s | Alors, tu marches où, aujourd'hui ? | Regard complice |
 
 Source du chiffre : Meerman et Brown, BMJ, 2014 (10 kg de gras : 8,4 kg en CO₂, 1,6 kg en eau).
+
+# Script voix off : 14-quand-tu-marches.mp4 (62 secondes, muet, voix ajoutée par Franck)
+
+Texte validé par Franck, sous-titré mot pour mot.
+
+| Temps | À dire |
+|---|---|
+| 0 s | Voici ce qui se passe dans ton corps, à chaque fois que tu sors marcher. |
+| 4 s | Retour en arrière, six mois plus tôt. |
+| 6,3 s | Une part de trop le midi, un grignotage le soir. Rien d'énorme, mais chaque jour. |
+| 10,7 s | Ce surplus, ton corps ne le jette pas : il le met de côté, dans des petites poches de graisse. |
+| 15,9 s | Elles grossissent, et ton tour de taille suit. |
+| 18,6 s | Et puis un soir, tu sors. Tes jambes réclament du carburant. |
+| 22,2 s | Ton corps donne l'ordre : on ouvre la réserve. Le gras passe dans le sang, direction les muscles. |
+| 27,5 s | Les premières minutes, c'est surtout le sucre qui y passe. Continue, et la part du gras augmente. |
+| 33,1 s | Une fois brûlé, il va où ? Tu l'expires. |
+| 35,8 s | Sur dix kilos, plus de huit s'en vont dans ton souffle. Le reste, c'est de l'eau. |
+| 40,5 s | Il y a aussi le gras que tu ne vois pas, autour de tes organes. C'est lui le plus risqué. |
+| 45,4 s | Et lui aussi recule, quand tu marches vite et souvent. |
+| 48,5 s | Après une sortie, le miroir ne dit rien. Après trois mois, ton pantalon, si. |
+| 53 s | Mais tes poches de graisse sont toujours là, juste vides. |
+| 56,2 s | Reprends tes vieilles habitudes, et elles se remplissent. |
+| 59,5 s | Alors ce soir, dix minutes dehors, et… (voix en suspens : la vidéo reboucle sur la première phrase) |
